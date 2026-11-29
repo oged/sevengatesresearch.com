@@ -165,6 +165,17 @@ Families used more than once within a 20-article window, from the backfill of 28
 
 ## Entries
 
+### 2026-11-29 · briefing/2026-11-29
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** Verified Saudi attack and interception disclosures open through their spread from the southern industrial coast to Riyadh and the Eastern Region, then identify the connected energy, aviation and civilian risks.
+- **Shape:** five ranked developments: the widening Saudi-Houthi exchange; operational and data defects observed in INEC's nationwide rehearsal; Taiwan's local-government rebalance under continued Chinese military pressure; the US Black Friday channel split; and an AI-assisted intrusion into College Board account and financial-aid systems. The ending names the damage, audit, recount, inflation and forensic evidence that could change each assessment.
+- **Visual:** a four-day event sequence separates the confirmed Jazan refinery strike, a Riyadh-bound UAV interception, a Riyadh-bound cruise-missile interception plus coalition response, and two ballistic missiles intercepted toward the Eastern Region. Canvas, Ink, Brass and Travertine carry the structure; muted red appears only for the confirmed fatal strike.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Fatality, injury, armed conflict and personal-data exposure are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Red Sea and Gulf security returns because attacks expanded overnight into Saudi Arabia's Eastern Region and prompted direct coalition retaliation, adding a new geographic and military escalation after 27 November's Hormuz shipping item. INEC returns through observed performance and configuration defects after yesterday's pre-exercise capacity brief. Taiwan supplies completed local results and Beijing's response rather than New Zealand's coalition count. Retail data add a verified demand and channel split. AI returns through a live operational intrusion rather than compute subsidy or credit exposure. The timeline differs from recent capacity cards, comparison bars, dashboards, route maps, response boards, scorecards and policy paths. No retired personification, distinction flourish, billing metaphor, paired epigram or reused joke.
+- **Evidence limits:** Saudi and Houthi disclosures come from parties to the conflict, and not every claimed target hit is independently verified. Yiaga's figures are preliminary observations from a 300-unit sample, while INEC's technical audits are pending. Taiwan's results await formal confirmation and close races may be recounted. Mastercard's estimates are preliminary and not adjusted for inflation. College Board has not disclosed the number of affected accounts or resolved the scope of financial-data access.
+
 ### 2026-11-28 · briefing/2026-11-28
 
 - **Type:** Daily Brief, no investment rating.
