@@ -165,6 +165,17 @@ Families used more than once within a 20-article window, from the backfill of 28
 
 ## Entries
 
+### 2026-11-30 · briefing/2026-11-30
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** OPEC+'s November meeting opens through the separation between a current transport-cost shock, an agreed capacity reference and a production-volume decision still left open.
+- **Shape:** five ranked developments: OPEC+'s deferred 2027 volume path; Spain's workable PP-UPN-Vox majority; the completed Nigerian bank recapitalisation and planned money-market instruments; China's production-demand PMI split; and the RBA's link from AI and provider concentration to payment and liquidity stress. The ending names the early producer meeting, overseas count, lending evidence, Chinese orders and operational resilience tests that could change the assessment.
+- **Visual:** a three-stage decision stack separates shipping and insurance costs above one-third of commodity value, the endorsed 2027 baseline reference and the volume decision scheduled for 6 June or earlier. Canvas, Ink, Brass and Travertine carry the structure; muted red is reserved for the explicitly negative transport-cost burden.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Armed conflict and cyber disruption are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Gulf energy risk returns through a new producer-policy decision and a quantified transport-cost burden rather than yesterday's attack sequence or 27 November's tanker count. Spain supplies a new national majority rather than Taiwan's local result or New Zealand's final count. Nigeria returns through the completed bank recapitalisation and announced market infrastructure rather than monetary-policy settings, FX distribution or election administration. China uses a new monthly demand-production split. AI returns through system-wide operational concentration rather than a single breach, compute subsidy or financing exposure. The decision stack differs from recent event sequences, capacity cards, comparison bars, dashboards, route maps and response boards. No retired personification, distinction flourish, billing metaphor, paired epigram or reused joke.
+- **Evidence limits:** OPEC+ set no new 2027 production volume, and its shipping-cost figure is a producer-group statement rather than a route-by-route dataset. Spain's result remains provisional pending overseas ballots and the formal count. CBN figures and plans are official statements; loan pricing and volumes have yet to show the effect of new capital. China's PMI is a survey diffusion index and one month does not establish a trend. The RBA's concentration data describe supported assets, not the probability of provider failure.
+
 ### 2026-11-29 · briefing/2026-11-29
 
 - **Type:** Daily Brief, no investment rating.

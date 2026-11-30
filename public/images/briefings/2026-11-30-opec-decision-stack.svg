@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">OPEC+ decision stack, 29 November 2026</title>
+  <desc id="desc">Seven voluntary cutters said shipping and insurance costs exceed one-third of commodity value. The full OPEC+ group endorsed assessed capacity as the reference for 2027 baselines and deferred the production-volume decision to 6 June 2027 or earlier.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="34" y="34" width="1132" height="607" rx="24" fill="#F4F0E8" stroke="#1A1F24" stroke-width="3"/>
+  <text x="80" y="91" fill="#A67C3D" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.2">OPEC+ · 29 NOVEMBER 2026</text>
+  <text x="80" y="138" fill="#1A1F24" font-family="Georgia, serif" font-size="35" font-weight="700">A baseline was fixed. The barrels were deferred.</text>
+  <text x="80" y="170" fill="#46504F" font-family="Arial, sans-serif" font-size="15">Three separate decisions, kept on their correct evidential level</text>
+
+  <rect x="80" y="210" width="306" height="280" rx="16" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="106" y="247" fill="#46504F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">MARKET STRAIN</text>
+  <text x="106" y="296" fill="#9B342E" font-family="Georgia, serif" font-size="48" font-weight="700">&gt;⅓</text>
+  <text x="106" y="328" fill="#1A1F24" font-family="Arial, sans-serif" font-size="19" font-weight="700">of commodity value</text>
+  <line x1="106" y1="348" x2="356" y2="348" stroke="#C6BFAE"/>
+  <text x="106" y="378" fill="#46504F" font-family="Arial, sans-serif" font-size="16">Shipping and insurance cost</text>
+  <text x="106" y="403" fill="#46504F" font-family="Arial, sans-serif" font-size="16">on disrupted routes, reported</text>
+  <text x="106" y="428" fill="#46504F" font-family="Arial, sans-serif" font-size="16">by seven voluntary cutters</text>
+  <text x="106" y="466" fill="#9B342E" font-family="Arial, sans-serif" font-size="13" font-weight="700">NEGATIVE COST PRESSURE</text>
+
+  <path d="M402 350 H430" stroke="#A67C3D" stroke-width="4"/>
+  <path d="M422 342 L432 350 L422 358" fill="none" stroke="#A67C3D" stroke-width="4"/>
+
+  <rect x="446" y="210" width="306" height="280" rx="16" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="472" y="247" fill="#46504F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">STRUCTURAL DECISION</text>
+  <text x="472" y="296" fill="#A67C3D" font-family="Georgia, serif" font-size="41" font-weight="700">2027</text>
+  <text x="472" y="328" fill="#1A1F24" font-family="Arial, sans-serif" font-size="19" font-weight="700">production baselines</text>
+  <line x1="472" y1="348" x2="722" y2="348" stroke="#C6BFAE"/>
+  <text x="472" y="378" fill="#46504F" font-family="Arial, sans-serif" font-size="16">Maximum sustainable capacity</text>
+  <text x="472" y="403" fill="#46504F" font-family="Arial, sans-serif" font-size="16">assessments endorsed as the</text>
+  <text x="472" y="428" fill="#46504F" font-family="Arial, sans-serif" font-size="16">reference for future quotas</text>
+  <text x="472" y="466" fill="#A67C3D" font-family="Arial, sans-serif" font-size="13" font-weight="700">REFERENCE AGREED</text>
+
+  <path d="M768 350 H796" stroke="#A67C3D" stroke-width="4"/>
+  <path d="M788 342 L798 350 L788 358" fill="none" stroke="#A67C3D" stroke-width="4"/>
+
+  <rect x="812" y="210" width="306" height="280" rx="16" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="838" y="247" fill="#46504F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">VOLUME DECISION</text>
+  <text x="838" y="296" fill="#1A1F24" font-family="Georgia, serif" font-size="41" font-weight="700">6 JUN</text>
+  <text x="838" y="328" fill="#1A1F24" font-family="Arial, sans-serif" font-size="19" font-weight="700">2027, or earlier</text>
+  <line x1="838" y1="348" x2="1088" y2="348" stroke="#C6BFAE"/>
+  <text x="838" y="378" fill="#46504F" font-family="Arial, sans-serif" font-size="16">Required production levels</text>
+  <text x="838" y="403" fill="#46504F" font-family="Arial, sans-serif" font-size="16">left open to market review</text>
+  <text x="838" y="428" fill="#46504F" font-family="Arial, sans-serif" font-size="16">and possible early action</text>
+  <text x="838" y="466" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">BARRELS NOT YET SET</text>
+
+  <rect x="80" y="524" width="1038" height="67" rx="10" fill="#1A1F24"/>
+  <text x="102" y="553" fill="#C69A52" font-family="Arial, sans-serif" font-size="13" font-weight="700">READING THE DECISION</text>
+  <text x="102" y="577" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="15">Transport risk is current. Capacity is the quota reference. The 2027 production path remains conditional.</text>
+  <text x="1092" y="618" text-anchor="end" fill="#46504F" font-family="Arial, sans-serif" font-size="12" font-weight="700">SEVEN GATES RESEARCH</text>
+</svg>
