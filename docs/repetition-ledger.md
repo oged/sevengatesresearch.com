@@ -165,6 +165,17 @@ Families used more than once within a 20-article window, from the backfill of 28
 
 ## Entries
 
+### 2026-12-01 · briefing/2026-12-01
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** Two transitions moving in opposite directions: a narrowly authorised first international-force step in Gaza and a 721-day extension of Guinea-Bissau’s electoral timetable.
+- **Shape:** four ranked developments: the limited Gaza stabilisation deployment amid continued civilian harm; Guinea-Bissau’s extended transition and the AU-ECOWAS response; the Bank of Japan’s inflation and further-tightening case, including AI demand; and the EU’s two-phase hybrid-crisis exercise. The ending identifies physical deployment, a funded electoral roadmap, Japan’s December decision and published exercise findings as the disconfirming evidence.
+- **Visual:** a proportional election-delay scale fixes the original and revised Guinea-Bissau dates around the calculated 721-day interval, then records the AU-ECOWAS response. Canvas, Ink, Brass and Travertine carry the structure; muted red is reserved for the documented postponement.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths, displacement, armed conflict and democratic suspension are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Gaza enters through a new operational approval whose narrow mandate is tested against live humanitarian conditions, rather than recent Gulf shipping and attack sequences. Guinea-Bissau supplies a quantified democratic delay and coordinated regional response, not another completed election result or Nigerian systems rehearsal. Japan joins monetary policy to AI-driven equipment demand and input inflation, distinct from yesterday’s Chinese PMI and Nigerian recapitalisation. The EU item concerns cross-system crisis rehearsal rather than a single breach or provider concentration. The delay scale is not an event sequence, dashboard, capacity card, comparison bar, route map, response board or decision stack. No retired personification, distinction flourish, billing metaphor, paired epigram or reused joke.
+- **Evidence limits:** The Gaza deployment approval does not establish that troops have entered, that their mandate will widen or that violence and aid restrictions will ease; casualty figures cited by the UN come from Gaza health authorities. Guinea-Bissau’s revised date may change again, and the 721-day interval is a calendar calculation rather than an institutional figure. The Bank of Japan speech signals a policy path but does not pre-commit the December meeting. The EU published the exercise scope and its own readiness assessment, not an independent evaluation or failure log.
+
 ### 2026-11-30 · briefing/2026-11-30
 
 - **Type:** Daily Brief, no investment rating.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Guinea-Bissau election calendar delayed by 721 days</title>
+  <desc id="desc">A proportional horizontal scale runs from the original election date of 6 December 2026 to the revised date of 26 November 2028, a 721-day postponement.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="40" y="36" width="1120" height="603" rx="22" fill="#F4F0E8" stroke="#1A1F24" stroke-width="3"/>
+  <text x="84" y="92" fill="#A67C3D" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">GUINEA-BISSAU · ELECTION CALENDAR</text>
+  <text x="84" y="145" fill="#1A1F24" font-family="Georgia, serif" font-size="39" font-weight="700">A democratic deadline moved 721 days.</text>
+  <text x="84" y="182" fill="#46504F" font-family="Arial, sans-serif" font-size="18">The transition now extends from an election due this week to one scheduled for late 2028.</text>
+
+  <line x1="124" y1="328" x2="1076" y2="328" stroke="#C6BFAE" stroke-width="16" stroke-linecap="round"/>
+  <line x1="124" y1="328" x2="1076" y2="328" stroke="#9B342E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="124" cy="328" r="24" fill="#1A1F24"/>
+  <circle cx="1076" cy="328" r="24" fill="#9B342E"/>
+
+  <rect x="84" y="224" width="300" height="84" rx="12" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="106" y="253" fill="#46504F" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">ORIGINAL ELECTION</text>
+  <text x="106" y="286" fill="#1A1F24" font-family="Georgia, serif" font-size="27" font-weight="700">6 DEC 2026</text>
+
+  <rect x="816" y="224" width="300" height="84" rx="12" fill="#FBF8F1" stroke="#9B342E" stroke-width="2"/>
+  <text x="838" y="253" fill="#9B342E" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">REVISED ELECTION</text>
+  <text x="838" y="286" fill="#1A1F24" font-family="Georgia, serif" font-size="27" font-weight="700">26 NOV 2028</text>
+
+  <rect x="382" y="367" width="436" height="106" rx="14" fill="#1A1F24"/>
+  <text x="600" y="409" fill="#C69A52" font-family="Georgia, serif" font-size="34" font-weight="700" text-anchor="middle">721 days added</text>
+  <text x="600" y="442" fill="#F4F0E8" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">calendar interval calculated by Seven Gates Research</text>
+
+  <rect x="84" y="513" width="1032" height="82" rx="12" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="108" y="544" fill="#A67C3D" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">INSTITUTIONAL RESPONSE</text>
+  <text x="108" y="574" fill="#46504F" font-family="Arial, sans-serif" font-size="16">AU and ECOWAS asked the authorities to reconsider and agree a shorter, inclusive, time-bound roadmap.</text>
+  <text x="1090" y="618" fill="#46504F" font-family="Arial, sans-serif" font-size="11" text-anchor="end">SOURCES: AU, 30 NOV 2026 · ECOWAS, 27 NOV 2026</text>
+</svg>
