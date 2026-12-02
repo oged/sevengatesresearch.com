@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Nigeria's Human Development Index rose from 0.378 to 0.568</title>
+  <desc id="desc">A line chart shows Nigeria's HDI rising from 0.378 in 1990 to 0.568 in 2025, crossing the 0.550 medium-human-development threshold after 2020. A card states Nigeria's 2025 rank of 164 and long-run annual growth of 1.17 percent.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="32" y="32" width="1136" height="611" rx="20" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="72" y="86" fill="#A67C3D" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2">NIGERIA · HUMAN DEVELOPMENT</text>
+  <text x="72" y="132" fill="#1A1F24" font-family="Georgia, serif" font-size="36" font-weight="700">Nigeria's HDI rose from 0.378 to 0.568.</text>
+  <text x="72" y="162" fill="#46504F" font-family="Arial, sans-serif" font-size="16">Human Development Index values published in UNDP's 2026 statistical annex</text>
+
+  <rect x="72" y="194" width="820" height="370" rx="14" fill="#FBF8F1" stroke="#C6BFAE"/>
+  <line x1="118" y1="472" x2="850" y2="472" stroke="#C6BFAE"/>
+  <line x1="118" y1="404" x2="850" y2="404" stroke="#C6BFAE"/>
+  <line x1="118" y1="336" x2="850" y2="336" stroke="#C6BFAE"/>
+  <line x1="118" y1="268" x2="850" y2="268" stroke="#A67C3D" stroke-dasharray="7 7"/>
+  <line x1="118" y1="200" x2="850" y2="200" stroke="#C6BFAE"/>
+  <text x="82" y="477" fill="#46504F" font-family="Arial, sans-serif" font-size="13">0.40</text>
+  <text x="82" y="409" fill="#46504F" font-family="Arial, sans-serif" font-size="13">0.45</text>
+  <text x="82" y="341" fill="#46504F" font-family="Arial, sans-serif" font-size="13">0.50</text>
+  <text x="82" y="273" fill="#A67C3D" font-family="Arial, sans-serif" font-size="13" font-weight="700">0.55</text>
+  <text x="82" y="205" fill="#46504F" font-family="Arial, sans-serif" font-size="13">0.60</text>
+  <text x="500" y="254" fill="#A67C3D" font-family="Arial, sans-serif" font-size="12" font-weight="700">MEDIUM-HDI THRESHOLD</text>
+
+  <polyline points="128,502 300,426 472,336 644,275 718,260 768,252 818,247 850,244" fill="none" stroke="#A67C3D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1A1F24" stroke="#FBF8F1" stroke-width="4">
+    <circle cx="128" cy="502" r="8"/><circle cx="300" cy="426" r="8"/><circle cx="472" cy="336" r="8"/><circle cx="644" cy="275" r="8"/><circle cx="718" cy="260" r="8"/><circle cx="768" cy="252" r="8"/><circle cx="818" cy="247" r="8"/><circle cx="850" cy="244" r="10"/>
+  </g>
+  <text x="112" y="554" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">1990</text>
+  <text x="284" y="554" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">2000</text>
+  <text x="456" y="554" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">2010</text>
+  <text x="628" y="554" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">2020</text>
+  <text x="830" y="554" fill="#1A1F24" font-family="Arial, sans-serif" font-size="13" font-weight="700">2025</text>
+  <text x="116" y="490" fill="#1A1F24" font-family="Arial, sans-serif" font-size="14" font-weight="700">0.378</text>
+  <text x="803" y="225" fill="#1A1F24" font-family="Arial, sans-serif" font-size="16" font-weight="700">0.568</text>
+
+  <rect x="924" y="194" width="202" height="112" rx="12" fill="#1A1F24"/>
+  <text x="946" y="224" fill="#C69A52" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">2025 HDI RANK</text>
+  <text x="946" y="278" fill="#FBF8F1" font-family="Georgia, serif" font-size="52" font-weight="700">164</text>
+  <rect x="924" y="326" width="202" height="112" rx="12" fill="#FBF8F1" stroke="#C6BFAE"/>
+  <text x="946" y="356" fill="#A67C3D" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">ANNUAL HDI GROWTH</text>
+  <text x="946" y="406" fill="#1A1F24" font-family="Georgia, serif" font-size="42" font-weight="700">1.17%</text>
+  <text x="946" y="427" fill="#46504F" font-family="Arial, sans-serif" font-size="12">1990–2025 average</text>
+  <rect x="924" y="458" width="202" height="106" rx="12" fill="#FBF8F1" stroke="#C6BFAE"/>
+  <text x="946" y="488" fill="#A67C3D" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3">LATEST MOVE</text>
+  <text x="946" y="526" fill="#1A1F24" font-family="Georgia, serif" font-size="30" font-weight="700">+0.002</text>
+  <text x="946" y="548" fill="#46504F" font-family="Arial, sans-serif" font-size="12">from 0.566 in 2024</text>
+
+  <text x="72" y="608" fill="#46504F" font-family="Arial, sans-serif" font-size="12">SOURCE: UNDP HUMAN DEVELOPMENT REPORT 2026, TABLE 2 · VALUES COVER 1990–2025</text>
+</svg>

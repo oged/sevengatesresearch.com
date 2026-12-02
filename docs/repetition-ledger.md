@@ -165,6 +165,17 @@ Families used more than once within a 20-article window, from the backfill of 28
 
 ## Entries
 
+### 2026-12-02 · briefing/2026-12-02
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** Nigeria's newly published Human Development Index path opens through the contrast between a 0.002 annual gain and a global development rate that has slowed to 0.001.
+- **Shape:** five ranked developments: Nigeria's HDI level and comparative position; the Kyiv strike that damaged the British ambassador's residence; the Bank of England's quantified energy-shock transmission; AfDB's Nigeria-inclusive green-mobility facility; and OpenAI's expanded enterprise cyber distribution through AWS. The ending names the local component data, escalation evidence, December rate vote, signed mobility projects and independently measured cyber outcomes that could change the assessment.
+- **Visual:** a single-series historical line plots Nigeria's HDI at eight verified dates from 1990 to 2025, marks the 0.550 medium-development threshold and separates the 2025 rank, long-run growth rate and latest change into factual cards. Canvas, Parchment, Ink, Brass and Travertine carry the design; no green or red is used.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths and repeated attacks on Kyiv are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Human development supplies a new welfare-outcome lead rather than another fiscal, monetary or election-administration opening. The Kyiv item concerns damage to a diplomatic residence and escalation risk rather than Gulf shipping or yesterday's Gaza deployment. The Bank of England item uses a quantified energy-shock response rather than provider concentration or an AI-financing exposure. African finance returns through a named transport facility with Nigeria among six pilots, rather than SME finance or monetary policy. OpenAI returns through enterprise cyber distribution and cloud procurement rather than capability classification, compute subsidy or model-development limits. The long-run HDI line differs from recent delay scales, decision stacks, event sequences, capacity cards, comparison bars, dashboards and route maps. No retired personification, distinction flourish, billing metaphor, paired epigram or reused joke.
+- **Evidence limits:** HDI combines national health, education and income estimates and can be revised; the headline score does not identify subnational distribution. The UK statements do not say the diplomatic residence was deliberately targeted and provide no casualty count. The Bank of England estimates are regime-dependent model results, while the December vote remains open. AfDB's $1.2 billion pipeline is indicative and the nearly $600 million target is not disbursed capital. OpenAI and AWS provide no adoption count, independent security outcome or Nigeria-specific availability commitment.
+
 ### 2026-12-01 · briefing/2026-12-01
 
 - **Type:** Daily Brief, no investment rating.
