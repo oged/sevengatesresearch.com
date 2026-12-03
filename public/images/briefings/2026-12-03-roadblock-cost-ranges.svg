@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Illegal roadblocks add time and cost to Nigerian transport</title>
+  <desc id="desc">Two horizontal range plots show illegal roadblocks accounting for five to ten percent of transit time and unauthorised collections contributing nine to fifteen percent of transport costs.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="48" y="44" width="1104" height="587" rx="24" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="84" y="102" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="2">NIGERIA | ROAD FREIGHT</text>
+  <text x="84" y="151" fill="#1A1F24" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Illegal roadblocks add time and cost.</text>
+  <text x="84" y="181" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="17">Joint Revenue Board estimates published 2 December 2026</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="84" y="251" fill="#1A1F24" font-size="20" font-weight="700">SHARE OF TRANSIT TIME</text>
+    <text x="1048" y="251" text-anchor="end" fill="#A67C3D" font-size="30" font-weight="700">5–10%</text>
+    <line x1="84" y1="295" x2="1048" y2="295" stroke="#C6BFAE" stroke-width="14" stroke-linecap="round"/>
+    <line x1="325" y1="295" x2="566" y2="295" stroke="#A67C3D" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="325" cy="295" r="10" fill="#1A1F24"/>
+    <circle cx="566" cy="295" r="10" fill="#1A1F24"/>
+    <text x="325" y="333" text-anchor="middle" fill="#1A1F24" font-size="17" font-weight="700">5%</text>
+    <text x="566" y="333" text-anchor="middle" fill="#1A1F24" font-size="17" font-weight="700">10%</text>
+
+    <text x="84" y="409" fill="#1A1F24" font-size="20" font-weight="700">SHARE OF TRANSPORT COST</text>
+    <text x="1048" y="409" text-anchor="end" fill="#A67C3D" font-size="30" font-weight="700">9–15%</text>
+    <line x1="84" y1="453" x2="1048" y2="453" stroke="#C6BFAE" stroke-width="14" stroke-linecap="round"/>
+    <line x1="518" y1="453" x2="807" y2="453" stroke="#A67C3D" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="518" cy="453" r="10" fill="#1A1F24"/>
+    <circle cx="807" cy="453" r="10" fill="#1A1F24"/>
+    <text x="518" y="491" text-anchor="middle" fill="#1A1F24" font-size="17" font-weight="700">9%</text>
+    <text x="807" y="491" text-anchor="middle" fill="#1A1F24" font-size="17" font-weight="700">15%</text>
+
+    <g fill="#46504F" font-size="14">
+      <text x="84" y="547">0%</text>
+      <text x="325" y="547" text-anchor="middle">5%</text>
+      <text x="566" y="547" text-anchor="middle">10%</text>
+      <text x="807" y="547" text-anchor="middle">15%</text>
+      <text x="1048" y="547" text-anchor="end">20%</text>
+    </g>
+    <text x="84" y="597" fill="#46504F" font-size="13">SOURCE: JOINT REVENUE BOARD, NIGERIA POLICE FORCE CAMPAIGN REPORT | RANGES ARE OFFICIAL ESTIMATES</text>
+  </g>
+</svg>

@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-03 · briefing/2026-12-03
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** Nigeria’s nationwide enforcement campaign against illegal revenue roadblocks opens through two official burden ranges, then tests whether removal can be measured in journey time and freight cost.
+- **Shape:** five ranked developments: Nigeria’s roadblock enforcement and transport burden; the Horn of Africa humanitarian funding gap; UK sanctions on Russian satellite and African payment networks; US and UK post-quantum migration warnings; and the ECB’s digital-euro pilot. The ending identifies corridor measurements, humanitarian access and funding, frozen transactions, public technical evidence and pilot rules that could change the assessment.
+- **Visual:** two common-scale horizontal range plots show 5% to 10% of transit time and 9% to 15% of transport cost. Canvas, Parchment, Ink, Brass and Travertine carry the design; no green or red is used because the ranges measure burden rather than a realised improvement or deterioration.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Famine risk, displacement and armed conflict are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. A domestic logistics-enforcement test replaces yesterday’s human-development outcome lead. The Horn item uses a fresh three-country funding shortfall and access warning rather than the recent maritime-route or adaptation-finance comparisons. Russia returns through space communications and an Africa-linked payment designation, rather than the Kyiv residence strike. Cyber risk uses a dated post-quantum migration deadline and bounded government assessment rather than enterprise distribution or a disclosed breach. The digital-euro pilot supplies a new payment-infrastructure test. The range plot differs from the recent historical line, delay scale, decision stack, event sequence, capacity card, comparison bars and dashboard.
+- **Evidence limits:** JRB’s burden ranges are official estimates without a published corridor dataset or baseline. The UN funding gap and famine warning can change with donor commitments and humanitarian access. Britain’s designations and allegations do not disclose frozen values or completed disruption. The cryptographic capability detail is not public, while US officials assess no immediate widespread threat. The digital euro remains a beta without legal-tender status and depends on EU legislation.
+
 ### Permanent retired register (standard 6.4)
 
 Retirement applies to the construction and metaphor family, not only the exact wording. Changing nouns, locations, drinks, vehicles or celebrities does not reset the device.
