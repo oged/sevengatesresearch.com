@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">CBN widens access, then limits non-bank risk</title>
+  <desc id="desc">A three-lane comparison of Nigeria's authorised dealer banks and two non-bank foreign exchange dealer categories, showing capital floors, access and position limits.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="34" y="34" width="1132" height="607" rx="20" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="70" y="78" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">NIGERIA | FOREIGN EXCHANGE</text>
+  <text x="70" y="119" fill="#1A1F24" font-family="Georgia, serif" font-size="31" font-weight="700">CBN widens access, then limits non-bank risk.</text>
+  <text x="70" y="146" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="15">Three authorised-dealer lanes effective 2 December 2026</text>
+
+  <rect x="70" y="177" width="1060" height="59" rx="10" fill="#FBF8F1" stroke="#C6BFAE"/>
+  <text x="94" y="202" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ENTRY GATE</text>
+  <text x="94" y="224" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Eligible payment companies and fintechs may apply. A payment-services licence alone is not FX authorisation.</text>
+
+  <rect x="70" y="262" width="328" height="269" rx="14" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <rect x="70" y="262" width="328" height="48" rx="14" fill="#1A1F24"/>
+  <rect x="70" y="292" width="328" height="18" fill="#1A1F24"/>
+  <text x="94" y="293" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">CATEGORY 1 | BANKS</text>
+  <text x="94" y="348" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">CAPITAL</text>
+  <text x="94" y="377" fill="#1A1F24" font-family="Georgia, serif" font-size="25" font-weight="700">Bank-licence rules</text>
+  <line x1="94" y1="397" x2="374" y2="397" stroke="#C6BFAE"/>
+  <text x="94" y="427" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">ACCESS</text>
+  <text x="94" y="455" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Full NFEM access</text>
+  <text x="94" y="479" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Within applicable bank licence</text>
+  <text x="94" y="508" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Existing FX Manual limits apply</text>
+
+  <rect x="436" y="262" width="328" height="269" rx="14" fill="#FBF8F1" stroke="#A67C3D" stroke-width="3"/>
+  <rect x="436" y="262" width="328" height="48" rx="14" fill="#A67C3D"/>
+  <rect x="436" y="292" width="328" height="18" fill="#A67C3D"/>
+  <text x="460" y="293" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">CATEGORY 2 | NON-BANK</text>
+  <text x="460" y="348" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">MINIMUM SHARE CAPITAL</text>
+  <text x="460" y="381" fill="#1A1F24" font-family="Georgia, serif" font-size="32" font-weight="700">₦20 billion</text>
+  <line x1="460" y1="397" x2="740" y2="397" stroke="#C6BFAE"/>
+  <text x="460" y="427" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">PRINCIPAL RULES</text>
+  <text x="460" y="455" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Up to $100k per resident / quarter</text>
+  <text x="460" y="479" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Maximum two $50k Form Cs</text>
+  <text x="460" y="508" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">No overnight positions</text>
+
+  <rect x="802" y="262" width="328" height="269" rx="14" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <rect x="802" y="262" width="328" height="48" rx="14" fill="#1A1F24"/>
+  <rect x="802" y="292" width="328" height="18" fill="#1A1F24"/>
+  <text x="826" y="293" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">CATEGORY 3 | NON-BANK</text>
+  <text x="826" y="348" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">MINIMUM SHARE CAPITAL</text>
+  <text x="826" y="381" fill="#1A1F24" font-family="Georgia, serif" font-size="32" font-weight="700">₦10 billion</text>
+  <line x1="826" y1="397" x2="1106" y2="397" stroke="#C6BFAE"/>
+  <text x="826" y="427" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">PRINCIPAL RULES</text>
+  <text x="826" y="455" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Retail transactions</text>
+  <text x="826" y="479" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Subject to the FX Manual</text>
+  <text x="826" y="508" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">No overnight positions</text>
+
+  <rect x="70" y="557" width="1060" height="43" rx="8" fill="#1A1F24"/>
+  <text x="94" y="584" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">TRANSITION DEADLINE</text>
+  <text x="295" y="584" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="15">Prior non-bank cross-border approvals cease after 28 February 2027.</text>
+  <text x="70" y="625" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="11">SOURCE: CENTRAL BANK OF NIGERIA CIRCULAR TED/FEM/FPC/PUB/001/006, DATED 2 DECEMBER 2026</text>
+</svg>

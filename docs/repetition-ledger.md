@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-04 · briefing/2026-12-04
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The CBN's new three-tier FX-dealer regime opens through the tension between wider eligibility and strict non-bank capital, position and reporting limits.
+- **Shape:** five ranked developments: Nigeria's FX-dealer categories; the three-day civilian toll from Russian attacks across Ukraine; US long yields above 5%; the Bank of England and FCA consortium's agentic-AI control map; and tighter EU visa access for Russian nationals. The ending identifies dealer approvals and pricing, casualty and attack evidence, Treasury auctions and inflation, supervisory guidance and AI incidents, and common EU implementation as the signals that could change each assessment.
+- **Visual:** a three-lane regulatory map compares authorised dealer banks with the ₦20 billion and ₦10 billion non-bank categories, then separates entry eligibility, transaction scope, the overnight-position ban and the 28 February 2027 transition deadline. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; no green or red is used because the graphic maps permissions and constraints rather than outcomes.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths and injuries are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. The domestic lead moves from road enforcement to the architecture of formal FX access. Ukraine returns because the UN documented a new three-day daytime attack sequence and civilian toll, rather than yesterday's diplomatic-property damage. Markets enter through a dated long-yield repricing and Nigerian funding transmission. AI uses operational evidence and fallback controls rather than post-quantum capability. EU policy concerns visa access and Schengen enforcement rather than the previous day's UK entity designations. The regulatory-lane graphic differs from the recent range plot, historical line, event sequence, decision stack, delay scale, capacity card, comparison bars, dashboard, route cards and response board.
+- **Evidence limits:** CBN eligibility does not establish that applicants will be approved, spreads will fall or market concentration will decline. Some Ukrainian casualty totals remained reports from local authorities while the UN had confirmed multiple casualties. Treasury yields can reverse and do not isolate one catalyst. The AI report reflects consortium members' views rather than formal Bank or FCA policy, and Nigerian deployment patterns are not measured in the report. EU implementation may vary until common rules and alerts are operational.
+
 ### 2026-12-03 · briefing/2026-12-03
 
 - **Type:** Daily Brief, no investment rating.
