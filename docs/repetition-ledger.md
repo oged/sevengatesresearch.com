@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-05 · briefing/2026-12-05
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** NNPC's collaboration agreement opens as a transaction-state inventory: the completed site work and signed document are separated from the capital, contracts, approvals and operating evidence still required.
+- **Shape:** five ranked developments: NNPC's proposed technical-equity partnership for Warri and Port Harcourt; stalled US payroll employment; the first UN-organised convoy towards Ta’iz since the latest escalation; the ECB's quantified AI productivity range and infrastructure concentration; and JAMB's four-part threshold for underage admission candidates. The ending identifies definitive refinery terms, US inflation and revisions, repeated humanitarian access, measured AI productivity and JAMB waiver decisions as the evidence that can change each assessment.
+- **Visual:** a six-gate transaction map marks site assessments and the collaboration agreement as completed, then shows definitive agreements, approvals, early works and sustained output as pending or evidentiary stages. A separate panel records the 2.4 MTPA methanol framework and December 2030 target. Canvas, Parchment, Ink, Brass, Brass Light, Travertine and Slate carry the design; no green or red is used because the graphic records disclosed status rather than performance.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Hunger, displacement and civilian casualties are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. The domestic lead moves from the architecture of FX access to the execution gates in an energy transaction. US employment uses a new monthly labour release and Nigerian funding transmission rather than the previous day's Treasury-yield level. Yemen enters through verified aid access and food-security evidence rather than the recent Gulf attack sequences. AI moves from control design to a central-bank estimate of economy-wide productivity and infrastructure concentration. JAMB supplies a rules-based education access item. The deal-gate map differs from the regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board used recently.
+- **Evidence limits:** The refinery partnership has no disclosed equity amount, executed definitive agreement, completed approvals or restart date. Payroll figures are preliminary and subject to revision, while one release cannot determine a recession or the Federal Reserve's response. The UN convoy's departure provides no confirmation of arrival or regular access, and humanitarian estimates can change. The ECB range is a staff estimate dependent on adoption breadth and speed. JAMB's published threshold provides no evidence yet on how the waiver process will operate in practice.
+
 ### 2026-12-04 · briefing/2026-12-04
 
 - **Type:** Daily Brief, no investment rating.
