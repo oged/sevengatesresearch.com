@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-06 · briefing/2026-12-06
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The joint OpenAI and Anthropic disclosure opens through the bounded evidence: weaknesses were found in existing cryptography, the affected methods remain undisclosed, NIST post-quantum standards are unaffected, and company migration has moved into the first half of 2027.
+- **Shape:** five ranked developments: the cryptographic disclosure and Bitcoin's weekend low; Nigeria's ₦130 billion federal-road release; a call for envoy-level Ukraine peace talks; The Gambia's completed vote and unfinished count; and Britain's funding for competing quantum testbeds. The ending identifies technical disclosure, Bitcoin price evidence, contract-level road delivery, a dated peace meeting, the official Gambian result and signed UK testbed contracts as the next decisive evidence.
+- **Visual:** four stacked date bands separate the December 2026 disclosure, first-half 2027 company response, 2030 and 2031 US federal deadlines, and the post-2035 NIST end-state. Canvas, Parchment, Ink, Brass, Brass Light, Travertine and Slate carry the design; no green or red is used because the graphic records dates and scope rather than good or bad performance.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. The Ukraine war is treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. AI moves from the previous day's productivity estimate to a disclosed security capability and a concrete migration response. Nigeria shifts from a proposed refinery transaction to released road funding and physical delivery tests. Ukraine enters through a new multilateral negotiating formation rather than casualty or sanctions evidence. The Gambia supplies a live West African constitutional process with the result explicitly left open. UK quantum procurement is treated as a portfolio of architectures and testbeds. The stacked migration clock differs from the recent deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The affected cryptographic methods, attack details and discovery timelines remain undisclosed, while the companies and NIST report no immediate public threat and continued confidence in post-quantum standards. Bitcoin trades continuously and the quoted low is time-bound. The road release lacks a published corridor allocation and completion record. The Ukraine statement has no meeting date, ceasefire terms or enforcement mechanism. The Gambian count was incomplete at the cutoff. UK awards remain subject to final contracts and long-run productivity and employment figures are projections.
+
 ### 2026-12-05 · briefing/2026-12-05
 
 - **Type:** Daily Brief, no investment rating.
