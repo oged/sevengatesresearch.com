@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Congo Ebola response burden and contact follow-up gap</title>
+  <desc id="desc">Ituri accounts for 66.4 percent of confirmed cases and 63.6 percent of confirmed deaths. North Kivu accounts for 27.7 percent of cases and 31.8 percent of deaths. Other provinces account for 5.9 percent of cases and 4.6 percent of deaths. Daily contact follow-up is 81 percent against a 95 percent operational target.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="42" y="42" width="1116" height="591" rx="10" fill="#F4F0E8" stroke="#1A1F24" stroke-width="3"/>
+  <rect x="42" y="42" width="1116" height="84" fill="#1A1F24"/>
+  <text x="78" y="78" fill="#C69A52" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">SEVEN GATES RESEARCH | 7 DECEMBER 2026</text>
+  <text x="78" y="108" fill="#FBF8F1" font-family="Georgia, serif" font-size="28" font-weight="700">Congo Ebola: concentrated burden, incomplete follow-up</text>
+
+  <text x="78" y="172" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">12,550 CONFIRMED CASES</text>
+  <rect x="78" y="192" width="1000" height="62" rx="4" fill="#C6BFAE"/>
+  <rect x="78" y="192" width="664" height="62" rx="4" fill="#A67C3D"/>
+  <rect x="742" y="192" width="277" height="62" fill="#46504F"/>
+  <text x="100" y="230" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="20" font-weight="700">Ituri 66.4%</text>
+  <text x="762" y="230" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="18" font-weight="700">North Kivu 27.7%</text>
+  <text x="1088" y="230" text-anchor="end" fill="#1A1F24" font-family="Arial, sans-serif" font-size="15" font-weight="700">Other 5.9%</text>
+
+  <text x="78" y="302" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">6,209 CONFIRMED DEATHS</text>
+  <rect x="78" y="322" width="1000" height="62" rx="4" fill="#C6BFAE"/>
+  <rect x="78" y="322" width="636" height="62" rx="4" fill="#8C3A32"/>
+  <rect x="714" y="322" width="318" height="62" fill="#46504F"/>
+  <text x="100" y="360" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="20" font-weight="700">Ituri 63.6%</text>
+  <text x="734" y="360" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="18" font-weight="700">North Kivu 31.8%</text>
+  <text x="1088" y="360" text-anchor="end" fill="#1A1F24" font-family="Arial, sans-serif" font-size="15" font-weight="700">Other 4.6%</text>
+
+  <line x1="78" y1="434" x2="1078" y2="434" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="78" y="476" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">DAILY CONTACT FOLLOW-UP</text>
+  <rect x="78" y="498" width="1000" height="34" rx="4" fill="#C6BFAE"/>
+  <rect x="78" y="498" width="810" height="34" rx="4" fill="#A67C3D"/>
+  <line x1="1028" y1="486" x2="1028" y2="544" stroke="#8C3A32" stroke-width="5"/>
+  <text x="888" y="523" text-anchor="end" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="17" font-weight="700">81% observed</text>
+  <text x="1028" y="569" text-anchor="middle" fill="#8C3A32" font-family="Arial, sans-serif" font-size="16" font-weight="700">95% target</text>
+  <text x="1078" y="523" text-anchor="end" fill="#1A1F24" font-family="Arial, sans-serif" font-size="15" font-weight="700">14-point gap</text>
+
+  <text x="78" y="608" fill="#46504F" font-family="Arial, sans-serif" font-size="15">Source: WHO Disease Outbreak News, published 4 December 2026; data to 2 December 2026.</text>
+</svg>

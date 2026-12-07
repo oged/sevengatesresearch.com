@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-07 · briefing/2026-12-07
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the operational effect of violence on Congo’s Ebola response, linking two deaths and restricted field movement to the measurable contact-follow-up gap.
+- **Shape:** five ranked developments: armed attacks obstructing the Congo Ebola response; Nigeria’s $53.3 billion reserve position; Adama Barrow’s declared Gambian election win; Britain’s shift from Ukrainian infantry training towards specialist aviation instruction; and Microsoft’s deterministic information-flow controls for AI agents. The ending names safe health access, audited reserve composition, lawful election review, written peace terms and independent agent tests as the evidence that could change each assessment.
+- **Visual:** two proportional bars compare the provincial distribution of confirmed cases and deaths, followed by a common-scale progress bar showing 81% daily contact follow-up against the 95% operational target. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; muted red is used only for deaths and the missed health-response target.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Deaths, disease and armed conflict are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Public health enters through a newly reported attack on the response system and a quantified surveillance gap. Nigeria moves from road funding to external buffers and currency transmission. The Gambian count advances from unfinished to a declared result. Ukraine moves from a proposed diplomatic channel to reproducible specialist military training. AI moves from cryptographic discovery to deterministic controls on agent information flow. The proportional burden and target-gap graphic differs from the recent migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** WHO figures are confirmed-case counts subject to reporting delays, and current insecurity can widen those delays. Nigeria’s headline reserve stock does not disclose liquidity, encumbrances or net forward positions. The Gambian result may face a petition within the constitutional window. Training totals do not measure battlefield effect. Fides was evaluated in a benchmark and has no disclosed production deployment evidence in the cited publication.
+
 ### 2026-12-06 · briefing/2026-12-06
 
 - **Type:** Daily Brief, no investment rating.
