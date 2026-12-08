@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">United Nations humanitarian appeal funding map</title>
+  <desc id="desc">A grid of one hundred cells shows 46 funded in brass and 54 unfunded in muted red for the 2026 humanitarian appeal. The 2027 appeal seeks 37 billion dollars for 148 million people through 29 response plans covering 41 countries.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="42" y="42" width="1116" height="591" rx="10" fill="#F4F0E8" stroke="#1A1F24" stroke-width="3"/>
+  <rect x="42" y="42" width="1116" height="86" fill="#1A1F24"/>
+  <text x="78" y="78" fill="#C69A52" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">SEVEN GATES RESEARCH | 8 DECEMBER 2026</text>
+  <text x="78" y="108" fill="#FBF8F1" font-family="Georgia, serif" font-size="28" font-weight="700">Humanitarian funding: 46 received, 54 missing</text>
+  <text x="78" y="164" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">2026 APPEAL FUNDING, EACH CELL = 1 PERCENTAGE POINT</text>
+  <g id="funding-grid">
+    <rect x="78" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="135" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="192" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="249" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="306" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="363" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="420" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="477" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="534" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="591" y="198" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="78" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="135" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="192" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="249" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="306" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="363" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="420" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="477" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="534" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="591" y="228" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="78" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="135" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="192" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="249" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="306" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="363" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="420" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="477" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="534" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="591" y="258" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="78" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="135" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="192" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="249" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="306" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="363" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="420" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="477" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="534" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="591" y="288" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="78" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="135" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="192" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="249" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="306" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="363" y="318" width="43" height="20" rx="3" fill="#A67C3D"/>
+    <rect x="420" y="318" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="318" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="318" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="318" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="78" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="135" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="192" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="249" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="306" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="363" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="420" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="348" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="78" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="135" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="192" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="249" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="306" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="363" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="420" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="378" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="78" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="135" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="192" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="249" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="306" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="363" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="420" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="408" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="78" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="135" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="192" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="249" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="306" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="363" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="420" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="438" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="78" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="135" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="192" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="249" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="306" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="363" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="420" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="477" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="534" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+    <rect x="591" y="468" width="43" height="20" rx="3" fill="#8C3A32"/>
+  </g>
+  <rect x="738" y="188" width="378" height="134" rx="7" fill="#1A1F24"/>
+  <text x="770" y="224" fill="#C69A52" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">2027 APPEAL</text>
+  <text x="770" y="272" fill="#FBF8F1" font-family="Georgia, serif" font-size="43" font-weight="700">$37 billion</text>
+  <text x="770" y="302" fill="#C6BFAE" font-family="Arial, sans-serif" font-size="16">29 plans across 41 countries</text>
+  <rect x="738" y="342" width="378" height="134" rx="7" fill="#FBF8F1" stroke="#A67C3D" stroke-width="3"/>
+  <text x="770" y="380" fill="#A67C3D" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">PEOPLE TARGETED IN 2027</text>
+  <text x="770" y="430" fill="#1A1F24" font-family="Georgia, serif" font-size="43" font-weight="700">148 million</text>
+  <text x="770" y="458" fill="#46504F" font-family="Arial, sans-serif" font-size="16">13 million more than a year earlier</text>
+  <rect x="78" y="530" width="24" height="24" rx="3" fill="#A67C3D"/>
+  <text x="114" y="549" fill="#1A1F24" font-family="Arial, sans-serif" font-size="17" font-weight="700">46% funded</text>
+  <rect x="250" y="530" width="24" height="24" rx="3" fill="#8C3A32"/>
+  <text x="286" y="549" fill="#1A1F24" font-family="Arial, sans-serif" font-size="17" font-weight="700">54% unfunded</text>
+  <text x="78" y="596" fill="#46504F" font-family="Arial, sans-serif" font-size="15">Source: United Nations Global Humanitarian Overview briefing, 7 December 2026.</text>
+</svg>
