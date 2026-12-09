@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Nigeria's third-quarter 2026 merchandise trade ledger</title>
+  <desc id="desc">A double-entry ledger balances 27.25 trillion naira of exports on the left against 17.68 trillion naira of imports and a 9.57 trillion naira surplus on the right. Petroleum supplied 90.24 percent of exports.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="41" y="41" width="1118" height="593" rx="12" fill="#F4F0E8" stroke="#1A1F24" stroke-width="4"/>
+  <path d="M41 53a12 12 0 0 1 12-12h1094a12 12 0 0 1 12 12v82H41z" fill="#1A1F24"/>
+  <text x="78" y="82" fill="#C69A52" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.1">SEVEN GATES RESEARCH | 9 DECEMBER 2026</text>
+  <text x="78" y="116" fill="#FBF8F1" font-family="Georgia, serif" font-size="29" font-weight="700">Nigeria’s Q3 trade ledger: the surplus still depends on petroleum</text>
+  <text x="78" y="174" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">₦ TRILLION, GOODS TRADE, Q3 2026</text>
+  <line x1="600" y1="190" x2="600" y2="518" stroke="#A67C3D" stroke-width="3"/>
+  <line x1="78" y1="205" x2="1122" y2="205" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="108" y="241" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8">EXPORTS</text>
+  <rect x="108" y="263" width="422" height="229" rx="8" fill="#1A1F24"/>
+  <text x="138" y="334" fill="#FBF8F1" font-family="Georgia, serif" font-size="52" font-weight="700">₦27.25tn</text>
+  <text x="138" y="374" fill="#C6BFAE" font-family="Arial, Helvetica, sans-serif" font-size="18">60.65% of total goods trade</text>
+  <rect x="138" y="412" width="222" height="44" rx="5" fill="#A67C3D"/>
+  <text x="154" y="441" fill="#FBF8F1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">90.24% petroleum</text>
+  <text x="360" y="440" fill="#C6BFAE" font-family="Arial, Helvetica, sans-serif" font-size="15">of export earnings</text>
+  <text x="670" y="241" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8">BALANCING ENTRIES</text>
+  <rect x="670" y="263" width="422" height="138" rx="8" fill="#46504F"/>
+  <text x="700" y="318" fill="#FBF8F1" font-family="Georgia, serif" font-size="41" font-weight="700">₦17.68tn</text>
+  <text x="700" y="360" fill="#F4F0E8" font-family="Arial, Helvetica, sans-serif" font-size="18">Imports</text>
+  <rect x="670" y="413" width="422" height="79" rx="8" fill="none" stroke="#A67C3D" stroke-width="4"/>
+  <text x="700" y="461" fill="#1A1F24" font-family="Georgia, serif" font-size="35" font-weight="700">+ ₦9.57tn</text>
+  <text x="930" y="460" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="18">Surplus</text>
+  <line x1="108" y1="518" x2="1092" y2="518" stroke="#1A1F24" stroke-width="3"/>
+  <text x="108" y="552" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Exports = imports + surplus</text>
+  <text x="1092" y="552" text-anchor="end" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="16">Imports rose 22.59% q/q; exports rose 0.86%</text>
+  <text x="78" y="601" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Source: National Bureau of Statistics, Foreign Trade in Goods Statistics Q3 2026, released 8 December 2026.</text>
+</svg>
