@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-10 · briefing/2026-12-10
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the change in the Federal Reserve's projected policy path after its unanimous 25-basis-point increase, focusing on the 50-basis-point upward revision to the median end-2027 rate.
+- **Shape:** five ranked developments: the Fed's rate increase and higher 2027 path; the European Commission's DiversifyEU proposals; a six-month health-access truce request for eastern Congo; Nigeria's first NDSTEP device-distribution batch; and AWS buyer-approved checkout for AI agents. The ending names inflation, EU legislation, monitored access, learning outcomes and payment-dispute evidence as the developments that could change each assessment.
+- **Visual:** a five-column revision matrix compares the Fed's September and December median policy-rate projections for 2026, 2027, 2028, 2029 and the longer run. The 2027 column is framed in Brass to show the largest revision. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; no green or red is used because a higher rate is not assigned a simple positive or negative meaning.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Conflict, disease and attacks on health workers are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. The Fed advances from an October hold to a unanimous increase and a materially higher 2027 projection. EU policy enters through a new supply-diversification and economic-interference package rather than visa restrictions. Congo returns because WHO set a new minimum truce period for sustained health access after the earlier operational evidence on restricted contact follow-up. Nigerian education is assessed through the gap between announced devices, the first batch and learning outcomes. Agentic AI moves from information-flow and action controls to signed buyer approval and payment liability. The projection revision matrix differs from the recent double-entry ledger, unit grid, proportional burden bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** Fed projections are participant medians rather than commitments. DiversifyEU requires legislative agreement and implementation. A requested truce has not been secured. NDSTEP's device count does not measure use or learning. AWS controls are provider claims without disclosed large-scale dispute evidence.
+
 ### 2026-12-09 · briefing/2026-12-09
 
 - **Type:** Daily Brief, no investment rating.

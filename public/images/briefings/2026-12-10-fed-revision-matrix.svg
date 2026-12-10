@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Federal Reserve median policy-rate projection revisions</title>
+  <desc id="desc">A five-column matrix compares September and December 2026 median Federal Reserve policy-rate projections. The 2027 projection rises from 4.1 to 4.6 percent, 2028 rises from 3.9 to 4.1 percent, and the longer-run rate rises from 3.2 to 3.4 percent.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="41" y="41" width="1118" height="593" rx="12" fill="#F4F0E8" stroke="#1A1F24" stroke-width="4"/>
+  <path d="M41 53a12 12 0 0 1 12-12h1094a12 12 0 0 1 12 12v90H41z" fill="#1A1F24"/>
+  <text x="78" y="80" fill="#C69A52" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.1">SEVEN GATES RESEARCH | 10 DECEMBER 2026</text>
+  <text x="78" y="118" fill="#FBF8F1" font-family="Georgia, serif" font-size="31" font-weight="700">The Fed’s 2027 rate path moved half a point higher</text>
+  <text x="78" y="180" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.6">MEDIAN FEDERAL-FUNDS RATE PROJECTION, PERCENT, YEAR END</text>
+  <line x1="78" y1="202" x2="1122" y2="202" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="82" y="244" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">SEPTEMBER 2026</text>
+  <text x="82" y="310" fill="#A67C3D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">DECEMBER 2026</text>
+  <text x="82" y="384" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">REVISION</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#1A1F24" font-size="17" font-weight="700">
+      <text x="310" y="220">2026</text><text x="495" y="220">2027</text><text x="680" y="220">2028</text><text x="865" y="220">2029</text><text x="1050" y="220">LONGER RUN</text>
+    </g>
+    <g fill="#46504F" font-family="Georgia, serif" font-size="28" font-weight="700">
+      <text x="310" y="250">4.1%</text><text x="495" y="250">4.1%</text><text x="680" y="250">3.9%</text><text x="865" y="250">3.6%</text><text x="1050" y="250">3.2%</text>
+    </g>
+    <g fill="#1A1F24" font-family="Georgia, serif" font-size="37" font-weight="700">
+      <text x="310" y="322">4.1%</text><text x="495" y="322">4.6%</text><text x="680" y="322">4.1%</text><text x="865" y="322">3.6%</text><text x="1050" y="322">3.4%</text>
+    </g>
+    <g fill="#1A1F24" font-size="19" font-weight="700">
+      <text x="310" y="388">0.0</text><text x="495" y="388">+0.5</text><text x="680" y="388">+0.2</text><text x="865" y="388">0.0</text><text x="1050" y="388">+0.2</text>
+    </g>
+  </g>
+  <g stroke="#C6BFAE" stroke-width="2">
+    <line x1="402" y1="205" x2="402" y2="414"/><line x1="587" y1="205" x2="587" y2="414"/><line x1="772" y1="205" x2="772" y2="414"/><line x1="957" y1="205" x2="957" y2="414"/>
+  </g>
+  <rect x="410" y="258" width="170" height="82" rx="8" fill="none" stroke="#A67C3D" stroke-width="4"/>
+  <rect x="78" y="438" width="1044" height="102" rx="8" fill="#1A1F24"/>
+  <text x="108" y="476" fill="#C69A52" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.6">WHAT CHANGED</text>
+  <text x="108" y="515" fill="#FBF8F1" font-family="Georgia, serif" font-size="25" font-weight="700">The committee now sees another half-point of tightening through end-2027.</text>
+  <text x="78" y="588" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14">Source: Federal Reserve Summary of Economic Projections, 9 December 2026. Revisions are percentage points.</text>
+</svg>
