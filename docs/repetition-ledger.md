@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-11 · briefing/2026-12-11
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the gap between November's gasoline-led monthly US price decline and the still-negative annual change in real hourly earnings, testing the previous day's higher Federal Reserve path with newly released inflation and pay data.
+- **Shape:** four ranked developments: US inflation and real pay; Nigeria's oversubscribed Treasury-bill auction at higher stop rates; rapid displacement after attacks in northern Mozambique; and an AI agent's reconstruction of molecular structures from raw cryo-EM data. The ending names broad US price relief, the next Nigerian auction, safe returns in Cabo Delgado and independent scientific replication as the evidence that could change each assessment.
+- **Visual:** a three-part equation strip connects nominal hourly earnings, the CPI-U change and the reported real hourly earnings change, followed by a separate annual check. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; no green or red is used because the monthly improvement and annual decline require separate time horizons rather than a simple directional judgement.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Armed attacks and displacement are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. US inflation advances from the Federal Reserve's projection to the first subsequent realised price and real-pay release. Nigeria enters through the price and composition of newly accepted domestic funding rather than trade, reserves or FX permissions. Mozambique uses a ten-day displacement shock rather than the recent Congo health-access evidence. AI moves from payment controls and cybersecurity to raw scientific-data analysis and self-written processing software. The equation strip differs from the recent Fed revision matrix, double-entry ledger, unit grid, proportional burden bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** November's US price fall was led by volatile gasoline and annual real hourly earnings remained negative. The auction analysis uses CBN results reported by FMDA, and high allotment does not determine the fiscal use or maturity profile of the proceeds. The UN's displacement count can rise as access and registration improve. OpenAI produced the benchmark and model results; harder complexes remain less reliable and independent replication is pending.
+
 ### 2026-12-10 · briefing/2026-12-10
 
 - **Type:** Daily Brief, no investment rating.
