@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Global oil demand loss and partial recovery</title>
+  <desc id="desc">A waterfall chart shows demand at 104.9 million barrels a day in 2025, a decline of 2.7 million in 2026, and a recovery of 2.2 million in 2027 to 104.4 million, leaving a 0.5 million barrel-a-day gap from 2025.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="44" y="40" width="1112" height="595" rx="8" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="84" y="94" fill="#A67C3D" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.2">SEVEN GATES RESEARCH · OIL BALANCE</text>
+  <text x="84" y="145" fill="#1A1F24" font-family="Georgia, serif" font-size="40" font-weight="700">2027 recovers most, but not all, of the demand loss</text>
+  <text x="84" y="178" fill="#46504F" font-family="Arial, sans-serif" font-size="18">Global oil demand · million barrels a day</text>
+
+  <line x1="84" y1="500" x2="1116" y2="500" stroke="#C6BFAE" stroke-width="2"/>
+  <line x1="84" y1="235" x2="1116" y2="235" stroke="#C6BFAE" stroke-width="1" stroke-dasharray="7 8"/>
+
+  <rect x="112" y="235" width="220" height="265" rx="5" fill="#1A1F24"/>
+  <text x="222" y="283" fill="#C69A52" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.2">2025 LEVEL</text>
+  <text x="222" y="373" fill="#FBF8F1" font-family="Georgia, serif" font-size="70" font-weight="700" text-anchor="middle">104.9</text>
+
+  <line x1="332" y1="235" x2="452" y2="235" stroke="#A67C3D" stroke-width="3"/>
+  <rect x="452" y="235" width="220" height="143" rx="5" fill="#C6BFAE" stroke="#A67C3D" stroke-width="2"/>
+  <text x="562" y="282" fill="#46504F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.2">2026 CHANGE</text>
+  <text x="562" y="350" fill="#1A1F24" font-family="Georgia, serif" font-size="55" font-weight="700" text-anchor="middle">−2.7</text>
+  <line x1="452" y1="378" x2="672" y2="378" stroke="#A67C3D" stroke-width="3"/>
+  <text x="562" y="414" fill="#46504F" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">2026 level: 102.2</text>
+
+  <rect x="760" y="259" width="206" height="119" rx="5" fill="#A67C3D"/>
+  <text x="863" y="300" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.2">2027 REBOUND</text>
+  <text x="863" y="355" fill="#FBF8F1" font-family="Georgia, serif" font-size="49" font-weight="700" text-anchor="middle">+2.2</text>
+  <line x1="672" y1="378" x2="760" y2="378" stroke="#A67C3D" stroke-width="3"/>
+
+  <rect x="966" y="259" width="150" height="241" rx="5" fill="#1A1F24"/>
+  <text x="1041" y="310" fill="#C69A52" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">2027 LEVEL</text>
+  <text x="1041" y="389" fill="#FBF8F1" font-family="Georgia, serif" font-size="46" font-weight="700" text-anchor="middle">104.4</text>
+
+  <path d="M332 220 H1116" fill="none" stroke="#A67C3D" stroke-width="2" stroke-dasharray="5 7"/>
+  <path d="M1041 220 V248" fill="none" stroke="#A67C3D" stroke-width="2"/>
+  <rect x="796" y="190" width="320" height="47" rx="4" fill="#FBF8F1" stroke="#A67C3D" stroke-width="2"/>
+  <text x="956" y="220" fill="#1A1F24" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Still 0.5 mb/d below 2025</text>
+
+  <text x="84" y="551" fill="#46504F" font-family="Arial, sans-serif" font-size="15">2025 and 2026 levels derived from the IEA's reported 2026 contraction and 2027 rebound.</text>
+  <text x="1116" y="551" fill="#46504F" font-family="Arial, sans-serif" font-size="15" text-anchor="end">Source: International Energy Agency</text>
+  <text x="1116" y="580" fill="#46504F" font-family="Arial, sans-serif" font-size="15" text-anchor="end">Published 11 December 2026</text>
+  <text x="84" y="606" fill="#46504F" font-family="Arial, sans-serif" font-size="13">Values may not sum exactly in other presentations because of rounding.</text>
+</svg>

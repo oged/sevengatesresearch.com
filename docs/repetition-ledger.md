@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-12 · briefing/2026-12-12
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the IEA's paired 2026 demand contraction and 2027 rebound, then uses the unrecovered 0.5 million barrel-a-day gap and Nigeria's limited spare capacity to frame the fiscal transmission.
+- **Shape:** five ranked developments: the partial global oil-demand recovery and disrupted supply; renewed US-Nigeria security cooperation after the Plateau killings; flat monthly UK GDP; GPT-6.3 Astra's longer operating horizon; and the scale of Yemen's ambulance and shelter response. The ending identifies safer energy infrastructure, measurable security outcomes, UK revisions, independent AI operating evidence and protected humanitarian access as the evidence that could change each assessment.
+- **Visual:** a waterfall bridge starts with derived 2025 global oil demand, subtracts the IEA's 2026 contraction, adds the projected 2027 rebound and marks the remaining 0.5 million barrel-a-day gap. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; no green or red is used because demand direction does not receive a simple positive or negative judgement.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Killings, conflict, wounded people, recovered remains and displacement are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Oil advances from a daily price settlement and EIA inventory forecast to an IEA world balance with a new demand contraction, a lower supply outlook and Nigeria-specific capacity evidence. Plateau advances from the reported attack toll and investigation to a named bilateral cooperation channel, with operational gaps stated. UK GDP supplies a fresh external-demand and diaspora-income signal. AI moves from raw scientific-data analysis to a flagship model's 24-hour operating horizon and multimodal API. Yemen advances from one convoy towards Ta'iz to a national emergency-response and shelter ledger. The waterfall bridge differs from the recent pay equation, Fed revision matrix, double-entry ledger, unit grid, proportional burden bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The IEA figures are estimates and forecasts, and the 2025 and 2026 levels in the visual are derived from rounded changes. The security statement supplies no operations, funding or timeline. Monthly GDP is preliminary and the ONS has disclosed a construction-data error awaiting fuller revision. OpenAI supplies the product claims, benchmarks and prices, while independent production evidence is pending. UN humanitarian counts can rise as access and registration improve.
+
 ### 2026-12-11 · briefing/2026-12-11
 
 - **Type:** Daily Brief, no investment rating.
