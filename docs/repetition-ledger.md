@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-13 · briefing/2026-12-13
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the divergence between low-income governments' public health spending and debt-interest burden, using the WHO's per-person comparison and budget shares to separate fiscal capacity from execution.
+- **Shape:** five ranked developments: the global health-financing divide; three proposed Ukraine holiday ceasefire windows; a US funding extension through 19 March; Nigeria's observer-accreditation opening and PVC collection transition; and South Africa's AI public-service working team. The ending names executed health budgets, a monitored ceasefire and exchange, full US appropriations, election-access totals and disclosed AI pilot terms as the evidence that could change each assessment.
+- **Visual:** two squares compare 2024 public health spending per person with area proportional to $2,814 in high-income countries and $9 in low-income countries. A separate callout compares the more-than-300-fold health-spending gap with the roughly 60-fold GDP-per-person gap. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design; no green or red is used because income-group spending levels are evidence rather than performance ratings.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. War, prisoners, civilian risk and health hardship are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Health finance enters through a new global public-spending and household-burden dataset rather than outbreak containment or humanitarian appeals. Ukraine advances from a request for envoy-level talks and specialist training to three named ceasefire windows plus a pending exchange. US fiscal policy uses an enacted funding extension rather than inflation, employment or rates. Nigeria's election process moves to live observer applications and the end of ward-level PVC collection. African AI shifts from a new model release to a named government working mechanism without treating discussion as procurement. The area-proportional square comparison differs from the recent oil waterfall, pay equation, Fed revision matrix, double-entry ledger, unit grid, proportional bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** WHO figures compare income groups and are not Nigeria-specific; approved health budgets can remain unspent. The ceasefires, prisoner exchange and monitoring arrangements are not yet completed. US funding remains temporary for most agencies. INEC portal dates do not measure observer quality or PVC collection. South Africa's working team has no disclosed budget, procurement, governance terms or delivery date.
+
 ### 2026-12-12 · briefing/2026-12-12
 
 - **Type:** Daily Brief, no investment rating.

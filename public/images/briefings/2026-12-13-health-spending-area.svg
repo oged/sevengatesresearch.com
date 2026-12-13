@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Public health spending per person by country income group</title>
+  <desc id="desc">A large 336-pixel square represents 2,814 dollars of annual public health spending per person in high-income countries. A small 19-pixel square represents 9 dollars in low-income countries. Area is proportional to spending.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="44" y="40" width="1112" height="595" rx="8" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="84" y="94" fill="#A67C3D" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.2">SEVEN GATES RESEARCH · HEALTH FINANCE</text>
+  <text x="84" y="145" fill="#1A1F24" font-family="Georgia, serif" font-size="40" font-weight="700">Public health spending differs by more than 300 to 1</text>
+  <text x="84" y="178" fill="#46504F" font-family="Arial, sans-serif" font-size="18">2024 domestic public spending per person · square area is proportional</text>
+
+  <rect x="112" y="226" width="336" height="336" rx="5" fill="#1A1F24"/>
+  <text x="280" y="278" fill="#C69A52" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.2">HIGH-INCOME COUNTRIES</text>
+  <text x="280" y="414" fill="#FBF8F1" font-family="Georgia, serif" font-size="78" font-weight="700" text-anchor="middle">$2,814</text>
+  <text x="280" y="458" fill="#C6BFAE" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">per person</text>
+
+  <rect x="650" y="543" width="19" height="19" fill="#A67C3D"/>
+  <line x1="669" y1="543" x2="744" y2="476" stroke="#A67C3D" stroke-width="2"/>
+  <rect x="744" y="394" width="326" height="132" rx="5" fill="#FBF8F1" stroke="#A67C3D" stroke-width="2"/>
+  <text x="772" y="432" fill="#46504F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.1">LOW-INCOME COUNTRIES</text>
+  <text x="772" y="492" fill="#1A1F24" font-family="Georgia, serif" font-size="58" font-weight="700">$9</text>
+  <text x="858" y="492" fill="#46504F" font-family="Arial, sans-serif" font-size="18">per person</text>
+
+  <rect x="650" y="226" width="420" height="124" rx="5" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="680" y="267" fill="#46504F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.1">THE COMPARISON</text>
+  <text x="680" y="319" fill="#1A1F24" font-family="Georgia, serif" font-size="31" font-weight="700">Health spending gap: &gt;300×</text>
+  <text x="680" y="342" fill="#46504F" font-family="Arial, sans-serif" font-size="16">GDP per person gap: about 60×</text>
+
+  <text x="84" y="604" fill="#46504F" font-family="Arial, sans-serif" font-size="13">Square side lengths use the square root of each spending value so that area, rather than width, carries the comparison.</text>
+  <text x="1116" y="576" fill="#46504F" font-family="Arial, sans-serif" font-size="15" text-anchor="end">Source: World Health Organization</text>
+  <text x="1116" y="604" fill="#46504F" font-family="Arial, sans-serif" font-size="15" text-anchor="end">Released 11 December 2026</text>
+</svg>
