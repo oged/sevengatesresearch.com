@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Barič explosion official emergency-response snapshot</title>
+  <desc id="desc">Serbia reported 14 deaths, 1,727 people examined, 1,640 blood units collected, and 4 CT scanners, 5 X-ray machines and 7 ultrasound units prepared within 15 to 20 minutes.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="44" y="40" width="1112" height="595" rx="8" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="82" y="91" fill="#A67C3D" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.1">SEVEN GATES RESEARCH · EMERGENCY RESPONSE</text>
+  <text x="82" y="141" fill="#1A1F24" font-family="Georgia, serif" font-size="40" font-weight="700">Barič explosion: the official response snapshot</text>
+  <text x="82" y="174" fill="#46504F" font-family="Arial, sans-serif" font-size="18">Latest casualty update and health-system mobilisation reported 13 December 2026</text>
+
+  <rect x="82" y="216" width="240" height="330" rx="6" fill="#1A1F24"/>
+  <text x="112" y="257" fill="#C69A52" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">LIVES LOST</text>
+  <text x="112" y="390" fill="#B04A42" font-family="Georgia, serif" font-size="112" font-weight="700">14</text>
+  <text x="112" y="433" fill="#FBF8F1" font-family="Arial, sans-serif" font-size="17">Fire not yet declared contained</text>
+  <text x="112" y="466" fill="#C6BFAE" font-family="Arial, sans-serif" font-size="15">Residents still barred from return</text>
+
+  <rect x="354" y="216" width="356" height="151" rx="6" fill="#FBF8F1" stroke="#A67C3D" stroke-width="2"/>
+  <text x="382" y="257" fill="#46504F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">PEOPLE EXAMINED</text>
+  <text x="382" y="329" fill="#1A1F24" font-family="Georgia, serif" font-size="69" font-weight="700">1,727</text>
+
+  <rect x="354" y="395" width="356" height="151" rx="6" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="382" y="436" fill="#46504F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">BLOOD UNITS COLLECTED</text>
+  <text x="382" y="508" fill="#1A1F24" font-family="Georgia, serif" font-size="69" font-weight="700">1,640</text>
+
+  <rect x="742" y="216" width="374" height="330" rx="6" fill="#FBF8F1" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="772" y="258" fill="#46504F" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">IMAGING READY IN 15–20 MINUTES</text>
+  <line x1="772" y1="278" x2="1086" y2="278" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="784" y="365" fill="#A67C3D" font-family="Georgia, serif" font-size="64" font-weight="700">4</text>
+  <text x="830" y="361" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">CT scanners</text>
+  <text x="784" y="438" fill="#A67C3D" font-family="Georgia, serif" font-size="64" font-weight="700">5</text>
+  <text x="830" y="434" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">X-ray machines</text>
+  <text x="784" y="511" fill="#A67C3D" font-family="Georgia, serif" font-size="64" font-weight="700">7</text>
+  <text x="830" y="507" fill="#1A1F24" font-family="Arial, sans-serif" font-size="18" font-weight="700">ultrasound units</text>
+
+  <text x="82" y="585" fill="#46504F" font-family="Arial, sans-serif" font-size="13">Blood collection and patient examinations are separate response measures, not a clinical sufficiency ratio.</text>
+  <text x="1116" y="585" fill="#46504F" font-family="Arial, sans-serif" font-size="14" text-anchor="end">Source: Government of Serbia</text>
+  <text x="1116" y="610" fill="#46504F" font-family="Arial, sans-serif" font-size="14" text-anchor="end">Health and casualty updates, 13 Dec 2026</text>
+</svg>

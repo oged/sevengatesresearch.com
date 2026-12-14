@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-14 · briefing/2026-12-14
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the rising human toll and unresolved hazards after the Barič explosives-factory blast, then separates the latest casualty evidence from the investigation into cause.
+- **Shape:** five ranked developments: Serbia's Barič emergency; Japan's December Tankan and weaker March forecast; INEC's polling-unit display of invalidated records; Claude Managed Agents for Amazon Bedrock; and financing announcements from the UN Water Conference. The ending names hazard clearance, the Bank of Japan decision, an INEC correction process, production agent evidence and signed water financing as the next decisive evidence.
+- **Visual:** an emergency-response snapshot places the 14 deaths in an Ink panel with muted red used only for lives lost, then reports 1,727 people examined, 1,640 blood units collected and the 4 CT, 5 X-ray and 7 ultrasound units prepared within 15–20 minutes. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design. A note prevents the two large health-response counts from being read as a clinical sufficiency ratio.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Death, injury, evacuation and industrial hazards are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Industrial safety enters through a fresh casualty and emergency-capacity record rather than war or disease-response data. Japan supplies a current-condition and forecast divergence across surveyed firms, distinct from the recent US rate, inflation and pay releases. INEC advances from observer registration and PVC access to named grounds for register invalidation and polling-unit inspection. AI moves from a flagship model's operating horizon to managed agent infrastructure, IAM authority and retained session state. Water finance is treated as commitments awaiting signed allocation and delivery. The response snapshot differs from the recent proportional-area square, oil waterfall, pay equation, Fed revision matrix, double-entry ledger, unit grid, proportional bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The Barič cause is under investigation and the official health counts describe mobilisation rather than injury severity or outcomes. Tankan balances are survey measures and March values are forecasts. INEC gives no national invalidation count or correction deadline. AWS describes a preview and supplies its own controls and examples. Water-conference announcements are pledges and initiatives rather than disbursements or completed services.
+
 ### 2026-12-13 · briefing/2026-12-13
 
 - **Type:** Daily Brief, no investment rating.
