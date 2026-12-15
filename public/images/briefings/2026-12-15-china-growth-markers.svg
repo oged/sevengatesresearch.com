@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">China's November growth markers</title>
+  <desc id="desc">A shared horizontal scale shows high-tech manufacturing up 18.3 percent, industrial value added up 4.6 percent, retail sales up 0.5 percent, fixed asset investment down 8.9 percent, and real estate investment down 22.1 percent.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="42" y="40" width="1116" height="595" rx="10" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="82" y="92" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.4" fill="#A67C3D">SEVEN GATES RESEARCH · CHINA ACTIVITY</text>
+  <text x="82" y="143" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#1A1F24">One scale, five different growth readings</text>
+  <text x="82" y="177" font-family="Arial, sans-serif" font-size="19" fill="#46504F">Official November 2026 data, year-on-year unless noted</text>
+
+  <line x1="370" y1="220" x2="1080" y2="220" stroke="#C6BFAE" stroke-width="2"/>
+  <line x1="370" y1="220" x2="370" y2="548" stroke="#C6BFAE" stroke-width="1"/>
+  <line x1="528" y1="220" x2="528" y2="548" stroke="#C6BFAE" stroke-width="1"/>
+  <line x1="686" y1="207" x2="686" y2="558" stroke="#1A1F24" stroke-width="3"/>
+  <line x1="844" y1="220" x2="844" y2="548" stroke="#C6BFAE" stroke-width="1"/>
+  <line x1="1002" y1="220" x2="1002" y2="548" stroke="#C6BFAE" stroke-width="1"/>
+  <text x="370" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#46504F">−20</text>
+  <text x="528" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#46504F">−10</text>
+  <text x="686" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1A1F24">0%</text>
+  <text x="844" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#46504F">+10</text>
+  <text x="1002" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#46504F">+20</text>
+
+  <text x="82" y="270" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1F24">HIGH-TECH MANUFACTURING</text>
+  <line x1="686" y1="266" x2="975" y2="266" stroke="#A67C3D" stroke-width="5"/>
+  <circle cx="975" cy="266" r="10" fill="#A67C3D"/>
+  <text x="1000" y="274" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1A1F24">+18.3%</text>
+
+  <text x="82" y="337" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1F24">INDUSTRIAL VALUE ADDED</text>
+  <line x1="686" y1="333" x2="759" y2="333" stroke="#A67C3D" stroke-width="5"/>
+  <circle cx="759" cy="333" r="10" fill="#A67C3D"/>
+  <text x="784" y="341" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1A1F24">+4.6%</text>
+
+  <text x="82" y="404" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1F24">RETAIL SALES</text>
+  <line x1="686" y1="400" x2="694" y2="400" stroke="#A67C3D" stroke-width="5"/>
+  <circle cx="694" cy="400" r="10" fill="#A67C3D"/>
+  <text x="719" y="408" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1A1F24">+0.5%</text>
+
+  <text x="82" y="471" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1F24">FIXED-ASSET INVESTMENT*</text>
+  <line x1="545" y1="467" x2="686" y2="467" stroke="#B04A42" stroke-width="5"/>
+  <circle cx="545" cy="467" r="10" fill="#B04A42"/>
+  <text x="520" y="475" text-anchor="end" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1A1F24">−8.9%</text>
+
+  <text x="82" y="538" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1F24">REAL-ESTATE INVESTMENT*</text>
+  <line x1="337" y1="534" x2="686" y2="534" stroke="#B04A42" stroke-width="5"/>
+  <circle cx="337" cy="534" r="10" fill="#B04A42"/>
+  <text x="337" y="514" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1A1F24">−22.1%</text>
+
+  <line x1="82" y1="575" x2="1116" y2="575" stroke="#C6BFAE" stroke-width="1.5"/>
+  <text x="82" y="606" font-family="Arial, sans-serif" font-size="14" fill="#46504F">* January–November year-on-year. Other readings are November year-on-year.</text>
+  <text x="1116" y="606" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#46504F">Source: National Bureau of Statistics of China · 15 Dec 2026</text>
+</svg>

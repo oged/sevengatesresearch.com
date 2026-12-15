@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-15 · briefing/2026-12-15
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the gap between China's high-tech manufacturing growth and retail sales, then places contracting fixed investment on the same scale to show the production-demand split.
+- **Shape:** five ranked developments: China's November production, consumption and investment data; EU sanctions tied to Iranian cyber sabotage with physical effects; Nigeria's G20 minerals agenda; Google's consumer-agent rollout; and UNMISS's warning about attacks and armed mobilisation in South Sudan. The ending identifies the next measurable evidence for domestic Chinese demand, cyber attribution, Nigerian mining projects, consumer-agent safety and South Sudan de-escalation.
+- **Visual:** a shared zero-centred scale plots five official Chinese growth readings, using Brass for positive activity and muted red only for the negative fixed-investment readings. It states the mixed periods and warns that the rates cover different activities and are not additive. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths, abductions, displacement and sabotage are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. China enters through a new production-consumption-investment cross-section rather than an interest-rate or inflation release. The cyber item follows a named industrial-control incident and physical losses rather than a generic security warning. Nigeria's G20 agenda is tested against project requirements instead of repeating the official resource valuation. The AI item concerns a consumer rollout, geographic limits and action approvals rather than yesterday's enterprise managed-agent infrastructure. South Sudan is handled through the UN mission's current civilian-protection warning. The single-scale marker visual differs from the recent emergency-response snapshot, proportional-area squares, oil waterfall, pay equation, Fed revision matrix, double-entry ledger, unit grid, proportional bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** China's indicators cover different activities and two periods, so their rates are not additive. EU sanctions reflect the Council's attribution and do not publish incident forensics. Nigeria's $700 billion figure is an official estimate rather than financed project value. Google's control claims are provider-authored and rollout is geographically uneven. UNMISS gives no casualty, abduction or displacement totals.
+
 ### 2026-12-14 · briefing/2026-12-14
 
 - **Type:** Daily Brief, no investment rating.
