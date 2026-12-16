@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">November 2026 US producer-price anatomy</title>
+  <desc id="desc">The final-demand index fell 0.1 percent in November. Goods fell 1.4 percent while services rose 0.5 percent. Energy fell 6.8 percent and gasoline fell 15.6 percent. The core measure rose 0.4 percent and the headline annual rate was 5.7 percent.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="34" y="32" width="1132" height="611" rx="12" fill="#F4F0E8" stroke="#1A1F24" stroke-width="2"/>
+  <text x="78" y="83" fill="#A67C3D" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2">SEVEN GATES RESEARCH · US INFLATION</text>
+  <text x="78" y="127" fill="#1A1F24" font-family="Georgia, serif" font-size="34" font-weight="700">The headline fell; the underlying signal stayed firm</text>
+  <text x="78" y="155" fill="#46504F" font-family="Arial, sans-serif" font-size="15">November 2026 monthly changes, seasonally adjusted, unless marked otherwise</text>
+
+  <rect x="420" y="194" width="360" height="112" rx="8" fill="#1A1F24"/>
+  <text x="600" y="227" text-anchor="middle" fill="#C69A52" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">FINAL DEMAND</text>
+  <text x="600" y="278" text-anchor="middle" fill="#FBF8F1" font-family="Georgia, serif" font-size="48" font-weight="700">−0.1%</text>
+
+  <path d="M600 306 V338 H278 V366 M600 338 H922 V366" fill="none" stroke="#C6BFAE" stroke-width="3"/>
+  <rect x="86" y="366" width="384" height="100" rx="8" fill="#FBF8F1" stroke="#A67C3D" stroke-width="2"/>
+  <text x="116" y="400" fill="#46504F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">GOODS</text>
+  <text x="116" y="444" fill="#9D4B43" font-family="Georgia, serif" font-size="38" font-weight="700">−1.4%</text>
+  <rect x="730" y="366" width="384" height="100" rx="8" fill="#FBF8F1" stroke="#A67C3D" stroke-width="2"/>
+  <text x="760" y="400" fill="#46504F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">SERVICES</text>
+  <text x="760" y="444" fill="#A67C3D" font-family="Georgia, serif" font-size="38" font-weight="700">+0.5%</text>
+
+  <rect x="86" y="492" width="222" height="72" rx="6" fill="#E9DED5"/>
+  <text x="106" y="518" fill="#46504F" font-family="Arial, sans-serif" font-size="12" font-weight="700">ENERGY</text>
+  <text x="106" y="550" fill="#9D4B43" font-family="Georgia, serif" font-size="25" font-weight="700">−6.8%</text>
+  <rect x="326" y="492" width="222" height="72" rx="6" fill="#E9DED5"/>
+  <text x="346" y="518" fill="#46504F" font-family="Arial, sans-serif" font-size="12" font-weight="700">GASOLINE</text>
+  <text x="346" y="550" fill="#9D4B43" font-family="Georgia, serif" font-size="25" font-weight="700">−15.6%</text>
+  <rect x="652" y="492" width="222" height="72" rx="6" fill="#E8E1D4"/>
+  <text x="672" y="518" fill="#46504F" font-family="Arial, sans-serif" font-size="12" font-weight="700">CORE MONTHLY</text>
+  <text x="672" y="550" fill="#A67C3D" font-family="Georgia, serif" font-size="25" font-weight="700">+0.4%</text>
+  <rect x="892" y="492" width="222" height="72" rx="6" fill="#E8E1D4"/>
+  <text x="912" y="518" fill="#46504F" font-family="Arial, sans-serif" font-size="12" font-weight="700">HEADLINE, 12 MONTHS</text>
+  <text x="912" y="550" fill="#1A1F24" font-family="Georgia, serif" font-size="25" font-weight="700">+5.7%</text>
+
+  <line x1="78" y1="592" x2="1122" y2="592" stroke="#C6BFAE"/>
+  <text x="78" y="618" fill="#46504F" font-family="Arial, sans-serif" font-size="12">Core excludes food, energy and trade services. Component indexes do not add directly to the headline.</text>
+  <text x="1122" y="618" text-anchor="end" fill="#46504F" font-family="Arial, sans-serif" font-size="12">Source: US Bureau of Labor Statistics · 15 Dec 2026</text>
+</svg>

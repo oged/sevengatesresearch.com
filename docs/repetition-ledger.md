@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-16 · briefing/2026-12-16
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens by separating the small decline in the US producer-price headline from rising services and the positive core reading, then identifies the energy and gasoline moves that produced the relief.
+- **Shape:** five ranked developments: November US producer prices; Nigeria's expanded Virtual Asset Council and operational taskforce; political agreement on the EU's 22nd Russia-sanctions package; Libya's electoral opening and household-price pressure; and Anthropic's completed security-logging goal alongside an unfinished alignment-monitoring target. The ending names the next measurable evidence for US inflation breadth, coordinated Nigerian authorisation, final EU legal scope, Libyan institutions and AI safety monitoring.
+- **Visual:** a branching anatomy diagram starts with the final-demand headline, separates goods from services, and places energy, gasoline, core and annual headline readings in supporting tiles. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design, with muted red reserved for negative monthly movements. A note states that the component indexes do not add directly to the headline.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Political division, public education disruption and conflict are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. US inflation enters through a producer-price component decomposition rather than the recent consumer-price, wage or interest-rate releases. Nigeria's virtual-asset item concerns institutional coordination, duplicated requirements and implementation evidence rather than the recent FX-dealer lanes or mining project gates. The EU item focuses on the legal duration and incomplete adoption of a new sanctions package rather than yesterday's cyber attribution. Libya supplies a new political-process, budget and household-cost test. Anthropic's update separates security observability from alignment evidence rather than covering product rollout or enterprise managed-agent infrastructure. The branching anatomy graphic differs from the recent shared scale, emergency-response snapshot, proportional-area squares, oil waterfall, pay equation, Fed revision matrix, double-entry ledger, unit grid, proportional bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The US monthly headline is energy-sensitive and does not establish the Federal Reserve's next decision. Nigeria's Notice creates coordination machinery but no new regulator or published single authorisation process. The EU package remained a political agreement at the cutoff and the full legal instrument was unpublished. Libya's endorsement does not complete the electoral framework or unify fiscal authority. Anthropic's update is a provider-authored self-assessment with sensitive evidence withheld.
+
 ### 2026-12-15 · briefing/2026-12-15
 
 - **Type:** Daily Brief, no investment rating.
