@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Nigeria's amended 2026 budget allocations</title>
+  <desc id="desc">Four proportional columns show capital expenditure at 25.4 trillion naira, debt service at 20.2 trillion, recurrent non-debt expenditure at 15.7 trillion and statutory transfers at 4.9 trillion.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="40" y="36" width="1120" height="603" rx="10" fill="#F4F0E8" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="84" y="95" fill="#1A1F24" font-family="Georgia,serif" font-size="34" font-weight="700">Nigeria’s amended 2026 budget</text>
+  <text x="84" y="129" fill="#46504F" font-family="Arial,sans-serif" font-size="17">Published allocations • ₦ trillion • share of stated ₦66.45tn total</text>
+  <line x1="84" y1="157" x2="1116" y2="157" stroke="#A67C3D" stroke-width="3"/>
+
+  <line x1="88" y1="525" x2="1112" y2="525" stroke="#1A1F24" stroke-width="2"/>
+
+  <rect x="118" y="228" width="190" height="297" rx="5" fill="#A67C3D"/>
+  <text x="213" y="210" text-anchor="middle" fill="#1A1F24" font-family="Georgia,serif" font-size="34" font-weight="700">₦25.4tn</text>
+  <text x="213" y="260" text-anchor="middle" fill="#FBF8F1" font-family="Arial,sans-serif" font-size="24" font-weight="700">38.2%</text>
+  <text x="213" y="558" text-anchor="middle" fill="#1A1F24" font-family="Arial,sans-serif" font-size="17" font-weight="700">CAPITAL</text>
+  <text x="213" y="581" text-anchor="middle" fill="#46504F" font-family="Arial,sans-serif" font-size="14">development fund</text>
+
+  <rect x="376" y="289" width="190" height="236" rx="5" fill="#1A1F24"/>
+  <text x="471" y="271" text-anchor="middle" fill="#1A1F24" font-family="Georgia,serif" font-size="34" font-weight="700">₦20.2tn</text>
+  <text x="471" y="321" text-anchor="middle" fill="#FBF8F1" font-family="Arial,sans-serif" font-size="24" font-weight="700">30.4%</text>
+  <text x="471" y="558" text-anchor="middle" fill="#1A1F24" font-family="Arial,sans-serif" font-size="17" font-weight="700">DEBT SERVICE</text>
+
+  <rect x="634" y="342" width="190" height="183" rx="5" fill="#46504F"/>
+  <text x="729" y="324" text-anchor="middle" fill="#1A1F24" font-family="Georgia,serif" font-size="34" font-weight="700">₦15.7tn</text>
+  <text x="729" y="374" text-anchor="middle" fill="#FBF8F1" font-family="Arial,sans-serif" font-size="24" font-weight="700">23.6%</text>
+  <text x="729" y="558" text-anchor="middle" fill="#1A1F24" font-family="Arial,sans-serif" font-size="17" font-weight="700">RECURRENT</text>
+  <text x="729" y="581" text-anchor="middle" fill="#46504F" font-family="Arial,sans-serif" font-size="14">non-debt</text>
+
+  <rect x="892" y="468" width="190" height="57" rx="5" fill="#C6BFAE" stroke="#1A1F24" stroke-width="1.5"/>
+  <text x="987" y="450" text-anchor="middle" fill="#1A1F24" font-family="Georgia,serif" font-size="34" font-weight="700">₦4.9tn</text>
+  <text x="987" y="505" text-anchor="middle" fill="#1A1F24" font-family="Arial,sans-serif" font-size="20" font-weight="700">7.4%</text>
+  <text x="987" y="558" text-anchor="middle" fill="#1A1F24" font-family="Arial,sans-serif" font-size="17" font-weight="700">TRANSFERS</text>
+  <text x="987" y="581" text-anchor="middle" fill="#46504F" font-family="Arial,sans-serif" font-size="14">statutory</text>
+
+  <text x="84" y="616" fill="#46504F" font-family="Arial,sans-serif" font-size="14">Source: State House, 16 Dec 2026. Rounded components total ₦66.2tn, ₦0.25tn below the stated total.</text>
+</svg>

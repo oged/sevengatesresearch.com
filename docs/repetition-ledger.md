@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-17 · briefing/2026-12-17
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the legal authority created by Nigeria's amended appropriation, then moves immediately to the debt-service share and the gap between authorised capital spending and executed projects.
+- **Shape:** five ranked developments: Nigeria's amended 2026 appropriation; the killing of four Nepalese UN peacekeepers in the Golan; weaker November US industrial production; three appointments that will reshape the ECB Executive Board; and the Model Hardware Standard for AI agents and physical devices. The ending names budget execution, an accountable strike investigation, the US inflation-rate interaction, the incoming ECB team's reaction function and physical-AI security evidence as the next decisive tests.
+- **Visual:** four vertical columns compare the published Nigerian allocations for capital, debt service, recurrent non-debt spending and statutory transfers, with both naira values and shares of the stated total. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design. A footer discloses that the rounded components total ₦66.2tn, ₦0.25tn below the stated ₦66.45tn total.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Death and armed conflict are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Nigeria enters through enacted expenditure composition and execution risk rather than recent regulation, minerals, election access or market auctions. The Golan item uses the UN's updated fatality account and focuses on protected-position deconfliction. US industry follows a production and utilisation release rather than another price index. ECB succession concerns institutional voting and policy continuity rather than a current rate decision. Physical AI moves from provider monitoring and managed agents to a device interoperability standard. The proportional column visual differs from the recent branching anatomy, shared scale, emergency-response snapshot, proportional-area squares, oil waterfall, pay equation, Fed revision matrix, double-entry ledger, unit grid, horizontal proportional bars, migration clock, deal-gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The State House release supplies rounded budget categories but not the detailed Act, cash-release schedule, revenue outturn or project execution. The UN reports Israel's acknowledgement and promised investigation, not its findings. November US industrial data are preliminary and do not determine the rate path. ECB appointees join a broader Governing Council and future voting cannot be inferred from biographies alone. MHS remains a provider-described research preview without public incident or large-scale production evidence.
+
 ### 2026-12-16 · briefing/2026-12-16
 
 - **Type:** Daily Brief, no investment rating.
