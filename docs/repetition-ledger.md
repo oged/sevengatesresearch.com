@@ -16,6 +16,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+### 2026-12-18 · briefing/2026-12-18
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with two central banks facing the same energy shock but choosing different actions, then uses the Bank of England's one-vote margin to show how narrow the pause was.
+- **Shape:** five ranked developments: the ECB's 25-basis-point increase and the Bank of England's 5-4 hold; first gas through Nigeria's AKK pipeline to Abuja; the UN's latest Gaza and West Bank evidence; November US import and export prices; and Anthropic's funded catalogue of AI-generated biology conjectures. The ending names the evidence that could alter each assessment.
+- **Visual:** a paired staircase shows the ECB deposit rate rising through June, September and December levels, alongside the Bank of England's November and December 4% plateau, a dashed 4.25% minority preference and nine vote dots. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design. No green or red is used because the choices are policy actions rather than simple gains or losses.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths, demolitions and humanitarian restrictions are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. European rates enter through a same-day institutional divergence rather than yesterday's ECB succession item or the recent Fed forecast matrix. AKK is tested through current flow evidence and missing operating data, distinct from previous refinery transaction gates. Gaza and the West Bank use a fresh Security Council briefing. US trade prices concern cross-border price transmission rather than producer, consumer or wage indexes. Claude Conjectures is treated as a funded falsification queue rather than a product launch, safety report or hardware interface. The paired rate staircase differs from the recent budget columns, branching anatomy, shared scale, emergency snapshot, proportional-area squares, waterfall, equation, revision matrix, ledger, unit grid, horizontal bars, clock, gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** ECB and Bank of England choices reflect different economies and mandates, so their rate levels are not directly comparable measures of tightness. The AKK release provides design capacity but no current flow, pressure, uptime or contracted-demand data. Gaza fatalities are attributed by the UN to the Gaza health ministry, and conditions can change rapidly. US trade-price indexes do not measure consumer prices directly. Anthropic's catalogue and internal tests are provider-authored; most conjectures remain experimentally unconfirmed.
+
 ### 2026-12-17 · briefing/2026-12-17
 
 - **Type:** Daily Brief, no investment rating.
