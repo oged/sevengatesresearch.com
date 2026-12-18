@@ -13,9 +13,12 @@ Turn a correct but dry article into prose a reader finishes. The analysis, figur
 2. Read the source in full (a PDF, a draft, or an existing `content/research/*.md`). Extract every figure.
 3. Name, privately, the article's one mechanism: the single thing a reader should understand by the end. Every story you add must illuminate it. A story that is merely interesting gets cut.
 
-## Standard v0.5 rules that bind a rewrite
+## Standard v6.6 rules that bind a rewrite
 
-- Keep the publication mode (standard 12.1). A rewrite may add narrative but must stay inside the mode's word range; if the material needs more, say so rather than overshooting.
+- Keep the publication mode (standard 12.1). A rewrite keeps the source's length unless the editor asks otherwise and stays inside the mode's range, or the Feature mode by editor acceptance; if the material needs more, say so rather than overshooting.
+- Inventory every figure, table, chart and source before and after the rewrite; nothing is lost unasked (standard 12.11, G21).
+- Open every image, SVG and PDF you write or touch and confirm it decodes in full (standard 11.5, G20).
+- Check the final text, not the plan, against the permanent retired register and the last 20 ledger entries (standard A1, A6, G8).
 - For stock research, the mandatory five-year share-price chart (standard 10.10) must be present and identical on the page and in the PDF. Add it if the source lacks it.
 - Never use "red team" in published copy (standard 14). Use contrarian case, challenge case or thesis stress test.
 - Charts are rebuilt in the Seven Gates system, never screenshotted (standard 10.9).
