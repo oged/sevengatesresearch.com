@@ -10,6 +10,7 @@ export type Briefing = {
   readingTime: string;
   kicker: string;
   hero?: string;
+  heroMobile?: string;
   heroAlt?: string;
   heroCaption?: string;
   marketLens?: string;
@@ -34,6 +35,7 @@ function parse(fileName: string): Briefing {
     readingTime: String(data.readingTime || "5 min"),
     kicker: String(data.kicker || "SEVEN GATES DAILY BRIEF"),
     hero: data.hero ? String(data.hero) : undefined,
+    heroMobile: data.heroMobile ? String(data.heroMobile) : undefined,
     heroAlt: data.heroAlt ? String(data.heroAlt) : undefined,
     heroCaption: data.heroCaption ? String(data.heroCaption) : undefined,
     marketLens: data.marketLens ? String(data.marketLens) : undefined,

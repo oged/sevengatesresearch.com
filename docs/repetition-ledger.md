@@ -19,6 +19,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 
 ## Permanent register
 
+
+### 2026-12-19 · briefing/2026-12-19 · editorial and graphics refresh
+
+- **Type:** Daily Brief revision, no investment rating; original dated 19 December retained.
+- **Entry route:** signed EU-India trade agreement foregrounded as a competitive development for Nigerian businesses, followed by Europe's product-design enforcement.
+- **Shape:** same five developments and core numbers, ranked with the trade pact first; direct dated source links, publication status, practical transmission channels, and observable next steps. The South Sudan figures are attributed to UNMISS and the financing target to OCHA; the road launch is not presented as completed work.
+- **Visuals:** replace decorative gateway illustration with a pair of accurately scaled zero-to-100% lower-bound bars, distinctly composed for desktop and mobile. Add the US current-account deficit comparison, zero-anchored, with the revised Q2 value of $260.0bn, Q3 $361.4bn, $101.4bn widening (39%), GDP shares 3.2% and 4.4%. Both figures use actual house fonts, vector geometry and dated sources.
+- **Cultural guests, quotations, anecdotes, jokes:** None. Civilian harm treated seriously.
+- **Freshness and corrections:** original edition's dated facts rechecked against the Commission, BEA, UN and State House releases; no underlying reported headline values or conclusion reversed. Revised ordering and new chart source notes constitute an editorial and graphics refresh. The title describes signature, not entry into force. The original ledger entry is retained.
+- **Evidence limits:** EU-India reported percentages are lower bounds, not exact shares or evidence of implementation; the summer 2027 objective is conditional. Deficits use seasonally adjusted quarterly figures; Q2 is revised. The UN's recorded figures are incomplete by nature. State House provides no contract, project value, length or completion schedule.
+
+
 ### 2026-12-19 · briefing/2026-12-19
 
 - **Type:** Daily Brief, no investment rating.

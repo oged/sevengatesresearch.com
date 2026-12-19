@@ -39,7 +39,10 @@ export default async function BriefingPage({ params }: { params: Promise<{ date:
     </header>
 
     {item.hero && <figure className="article-hero">
-      <img src={item.hero} alt={item.heroAlt || ""} />
+      <picture>
+        {item.heroMobile && <source media="(max-width: 600px)" srcSet={item.heroMobile} />}
+        <img src={item.hero} alt={item.heroAlt || ""} />
+      </picture>
       <figcaption>{item.heroCaption || "Editorial illustration."}</figcaption>
     </figure>}
 
