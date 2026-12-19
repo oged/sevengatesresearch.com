@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 50437)
+Total output lines: 958
+
 Warning: truncated output (original token count: 42656)
 Total output lines: 997
 
@@ -15,6 +18,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 - Newest entry first.
 
 ## Permanent register
+
+### 2026-12-19 · briefing/2026-12-19
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** The edition opens with the European Commission turning addictive interface design into a quantified regulatory liability, then separates the size of the fine from the corrective product changes still due.
+- **Shape:** five ranked developments: the EU's TikTok fine and design remedies; the signed EU-India trade agreement; the wider US current-account deficit; rising civilian harm and an underfunded response in South Sudan; and road rehabilitation launched in Anambra's Harbour Industrial Layout without published delivery terms. The ending names the measurable evidence that could alter each assessment.
+- **Visual:** two architectural gateways frame the reported export shares liberalised by the EU-India agreement, with a central keystone carrying the combined population and a footer stating the share of world population and output. Canvas, Parchment, Ink, Brass, Travertine and Slate carry the design. No green or red is used because liberalisation shares are scope measures rather than performance judgements.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian deaths, sexual violence and humanitarian constraints are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. TikTok enters through a final enforcement decision about interface design rather than an AI product or safety evaluation. EU-India concerns a signed trade framework rather than sanctions or European monetary policy. The US item uses the full external account and investment position rather than a price, production or rate release. South Sudan advances from a qualitative mobilisation warning to a new quarterly civilian-harm record and humanitarian appeal. Anambra's project is tested against missing contract and delivery evidence. The paired gateway visual differs from the recent rate staircase, budget columns, branching anatomy, shared scale, emergency snapshot, proportional-area squares, waterfall, equation, revision matrix, ledger, unit grid, horizontal bars, clock, gate map, regulatory lanes, range plot, historical line, event sequence, decision stack, delay scale, capacity card, dashboard, route cards and response board.
+- **Evidence limits:** The Commission's usage figures and legal findings may be contested, while design changes are not yet implemented. The EU-India agreement requires consent and ratification. US external accounts are quarterly and subject to revision. UN conflict figures can rise as access improves and do not capture every victim. The Anambra release omits project value, road lengths, contractor, schedule and physical progress.
 
 ### 2026-12-18 · briefing/2026-12-18
 
@@ -464,14 +478,7 @@ Published 18 December 2026 from the editor's draft "Not as Simple as ABC" (PDF v
 
 - **Type:** Daily Brief, no investment rating.
 - **Entry route:** The lead opens with the 10% weekly Nasdaq fall and the Asian policy response, then identifies the financing question beneath AI infrastructure valuations.
-- **Shape:** five ranked developments: the AI-equity retreat and market-stabilization measures, the suspected drone attack on a Russian vessel in Benghazi, Ghana's monetary-policy framework repair, Nigeria's leadership of a continental asset-recovery forum and OpenAI's proposal for common model-development limits. The ending states the observable evidence that could alter each assessment.
-- **Visual:** three price cards separate the Nasdaq and KOSPI declines from the early Nasdaq 100 futures rebound; a policy strip records Taiwan's higher short-sale margin, restriction and authorized stabilization fund. Canvas, Ink and Brass frame the figure, with red and green reserved for actual price direction.
-- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Injuries and geopolitical risk are treated seriously.
-- **Memorable phrase:** None deliberately introduced.
-- **Freshness check:** the last 20 entries and permanent retired register were checked before and after drafting. Markets and AI return through a broad equity repricing and financing test, rather than the previous day's measured chip-design gains. Africa enters through a monetary operating framework, cross-border asset recovery and North African maritime security, rather than the prior gas and boat-safety items. The response-board visual differs from the preceding scale comparison, agreement scoreboard, delivery scoreboard and policy path. No retired personification, distinction flourish, billing metaphor, paired epigram or reused joke.
-- **Evidence limits:** the early futures rebound can reverse and policy support may not arrest the equity decline. Attribution for the Benghazi attack was unresolved at the cut-off. Ghana's operating changes require confirmation in money-market rates. The asset-recovery statements provide no values, country targets or reporting timetable. OpenAI's common metric is a company proposal and cross-lab data differences complicate comparison.
-
-### 2026-11-22 · briefing/2026-11-22
+- **Shape:** five ranked developments: the AI-equity retreat and market-stabilization measures, the suspected drone attack on a Russian vessel in Benghazi, Ghana's monetary-policy framework repair, Nigeria's leadership of a continental asset-recovery forum and …437 tokens truncated…11-22
 
 - **Type:** Daily Brief, no investment rating.
 - **Entry route:** COP31 opens through the financing scale and dated 2027 process attached to the 2035 adaptation target, with Nigeria's access and cost-of-capital constraints stated directly.

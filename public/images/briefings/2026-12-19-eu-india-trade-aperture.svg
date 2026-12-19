@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">The EU-India trade aperture</title>
+  <desc id="desc">An architectural data graphic showing about two billion people in the free-trade area, more than 96 percent of EU exports liberalised and more than 99 percent of Indian exports liberalised.</desc>
+  <rect width="1200" height="675" fill="#FBF8F1"/>
+  <rect x="40" y="40" width="1120" height="595" rx="28" fill="#F4F0E8" stroke="#1A1F24" stroke-width="3"/>
+  <text x="88" y="112" fill="#1A1F24" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700">The EU-India trade aperture</text>
+  <text x="88" y="151" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="22">Share of exports covered by the signed agreement</text>
+
+  <path d="M110 517V316C110 241 171 180 246 180h180c75 0 136 61 136 136v201" fill="none" stroke="#1A1F24" stroke-width="22"/>
+  <path d="M638 517V316c0-75 61-136 136-136h180c75 0 136 61 136 136v201" fill="none" stroke="#A67C3D" stroke-width="22"/>
+  <line x1="110" y1="517" x2="562" y2="517" stroke="#1A1F24" stroke-width="22"/>
+  <line x1="638" y1="517" x2="1090" y2="517" stroke="#A67C3D" stroke-width="22"/>
+
+  <text x="336" y="297" text-anchor="middle" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">EU EXPORTS TO INDIA</text>
+  <text x="336" y="391" text-anchor="middle" fill="#1A1F24" font-family="Georgia, 'Times New Roman', serif" font-size="90" font-weight="700">&gt;96%</text>
+  <text x="336" y="433" text-anchor="middle" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="21">trade liberalised</text>
+
+  <text x="864" y="297" text-anchor="middle" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">INDIAN EXPORTS TO EU</text>
+  <text x="864" y="391" text-anchor="middle" fill="#A67C3D" font-family="Georgia, 'Times New Roman', serif" font-size="90" font-weight="700">&gt;99%</text>
+  <text x="864" y="433" text-anchor="middle" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="21">trade liberalised</text>
+
+  <rect x="465" y="482" width="270" height="94" rx="47" fill="#1A1F24" stroke="#FBF8F1" stroke-width="6"/>
+  <text x="600" y="522" text-anchor="middle" fill="#FBF8F1" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">≈ 2 billion</text>
+  <text x="600" y="551" text-anchor="middle" fill="#C6BFAE" font-family="Arial, Helvetica, sans-serif" font-size="17">people in the combined market</text>
+
+  <line x1="88" y1="592" x2="1112" y2="592" stroke="#C6BFAE" stroke-width="2"/>
+  <text x="88" y="620" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="17">About one quarter of world population and economic output</text>
+  <text x="1112" y="620" text-anchor="end" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="16">Source: European Commission and Government of India, 16 Dec 2026</text>
+</svg>
