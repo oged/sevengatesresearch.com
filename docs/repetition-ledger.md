@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-20 · briefing/2026-12-20
+
+- **Type:** Daily Brief, no investment rating.
+- **Entry route:** An industrial customer's avoided generator fuel purchases introduce the question of how distributed solar could alter the revenue base and fixed network costs of Nigeria's electricity distributors.
+- **Shape:** Five ranked developments: Nigeria's measured solar-share gain; the eight-country Berlin declaration on safe shipping and grain; UNIFIL's residual tasks and unresolved successor arrangement; the year-to-date repricing and narrowing of the US two-to-ten-year yield spread; and live-video voice AI with new capability and oversight limits. Three numbers and a conditional maritime de-escalation scenario close the edition.
+- **Visual:** A matched-period connected-dot plot compares the four leading percentage-point increases in solar generation share, on one 0–25% scale. Nigeria is picked out with Brass and a Parchment row. Desktop and mobile versions preserve the data, scale, contrast, dates and source. Canvas, Ink, Brass, Travertine and Slate; neither direction receives a green or red judgement.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Civilian safety treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Recent 20 entries and permanent retired register reviewed; no reused humour, quotation or anecdote. Solar adoption addresses customer-level electricity economics rather than pipeline commissioning or refinery capacity. The Gulf item advances to the 18 December cross-regional shipping declaration, not a repetition of tactical incidents. Lebanon concerns the mandate-ending resolution, distinct from the earlier Golan fatalities. Rates use the two-to-ten-year curve's year-to-date change rather than another central-bank decision or inflation release. GPT-Live's video and frontend assessment differ from earlier AI hardware or conjecture items. The matched-period connected-dot comparison differs from the preceding trade-coverage bars and rate staircases.
+- **Evidence limits:** Solar figures reflect available, matched months of Ember data, January to August for Nigeria; off-grid generation is incompletely measured. Rankings are limited to countries with timely data. Distribution tariff and customer effects are conditional. The Berlin declaration is diplomatic rather than an implemented ceasefire. UNIFIL's mandate expiry is separate from physical withdrawal. Treasury par rates are observed benchmark yields, not issuer costs or forecasts. OpenAI's capability and safety findings are provider-authored, not independent field evidence.
+
+
 ### 2026-12-19 · briefing/2026-12-19 · editorial and graphics refresh
 
 - **Type:** Daily Brief revision, no investment rating; original dated 19 December retained.
