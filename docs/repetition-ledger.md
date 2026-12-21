@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-21 · briefing/2026-12-21
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6.
+- **Entry route:** The reported election-related death toll rises while total reported security deaths fall, exposing a specific risk to electoral participation as incidents spread geographically.
+- **Shape:** Five ranked developments: CDD's November campaign-security evidence; Ukraine's reported disruption of the Kerch railway crossing before the holiday pauses; China's nineteenth monthly lending-benchmark hold; expansion of the Tumaini Ebola vaccine trial in the DRC alongside treatment-access evidence; and the effective-date changes to passive AI exposure in the Nasdaq-100. Three numbers and an independently monitored campaign-security scenario close the edition.
+- **Visual:** A pair of stacked columns on a common zero-based scale compares October's 157 broader and 16 election-related incidents with November's 156 and 25. The callout gives the changes in election-related and all recorded incidents. Canvas, Ink, Brass, Travertine, Parchment and Slate; Brass identifies the category without suggesting a positive outcome. Desktop and mobile formats preserve identical counts and aligned axes, and the source and reporting periods appear in both.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Death, conflict and disease are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Recent entries and permanent register checked against final copy. Election security uses a new independent monthly incident tracker rather than the earlier constitutional state-police process. Ukraine concerns the reported transport interruption, not a new ceasefire announcement or commercial-vessel disruption. China uses today's unchanged lending benchmarks rather than the previous production and retail releases. DRC revisits the outbreak through the WHO's completed visit, additional trial site and treatment-access evidence. Nasdaq covers implementation and portfolio exposure rather than model capability or safety. The stacked counts distinguish two categories and their combined totals, unlike the previous columns of independent budget allocations and the solar connected-dot comparison.
+- **Evidence limits:** CDD's October and November figures count monitored events, not a comprehensive census; party responsibility remains disputed in some incidents. The bridge claim is attributed to Ukraine and lacks Russian confirmation at the reporting cutoff. The PBOC announcement is reproduced by Beijing Daily and corroborated by Reuters; rates are benchmarks, not actual borrower pricing. WHO's numbers are reported through 18 December, and the vaccine remains under investigation. Nasdaq's notice supplies index membership and tracking-product assets, not company-level trading flows or expected returns.
+
+
 ### 2026-12-20 · briefing/2026-12-20
 
 - **Type:** Daily Brief, no investment rating.
