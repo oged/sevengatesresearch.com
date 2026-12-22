@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-22 · briefing/2026-12-22
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6.
+- **Entry route:** An illustrative $100,000 purchase converts the documented weekly average official and parallel rates into two naira amounts, exposing the uncertainty in an import budget where access to official dollars varies.
+- **Shape:** Five ranked developments: the wider weekly currency premium and November FX flow composition; Senegal's newly approved IMF financing and unresolved debt treatment; congressional passage of advanced AI export controls; Saudi monthly crude exports and a new port attack alongside Nigeria's strategic product reserve agreement; Sudan's reported drone fatalities and funding deficit. Three numbers and a conditional recovery in private FX supply close the edition.
+- **Visual:** Two proportionally scaled gap bars share a zero-to-150-naira-per-dollar axis, with the latest premium in Brass. An arithmetic panel derives the ₦130.14 difference from the latest weekly parallel and NFEM rates; the change is ₦16.94, approximately 15%. Canvas, Ink, Brass, Travertine, Parchment and Slate. Desktop and mobile versions preserve the dates, values, zero baseline and source.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Deaths in Jazan and Sudan are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Recent twenty entries and permanent retirement register reviewed; no reused jokes, anecdotes or figurative devices. FX uses observed weekly average rate divergence alongside November flow composition. Senegal covers the new board approval and debt assessment, rather than a prospective programme. AI covers a legislative vote, supply and access rather than model releases or index rebalancing. The oil item distinguishes a historical supply increase, a new attack at Jazan and a domestic product reserve agreement rather than recycling shipping declarations. Sudan's drone fatalities and humanitarian access differ from the South Sudan conflict updates. The gap bars plus latest weekly rate arithmetic differ from preceding election stacks, solar connected dots and independent budget columns.
+- **Evidence limits:** FMDA rates are weekly averages, not executable quotes; example before fees and conditional on access. Quest analysis of November FMDQ flow data covers a different period and is attributed accordingly. Senegal approval and assessment are reported by Reuters; primary creditor statement confirms negotiation commitment, not agreed terms. The US bill awaits signature. Saudi export data refer to October; the ministry attributes casualties and says port operations remained unaffected. NNPC's memorandum does not describe funded inventory. The UN figures are documented deaths and undercount the actual toll; Nyala figures remain reported.
+
+
 ### 2026-12-21 · briefing/2026-12-21
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6.
