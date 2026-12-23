@@ -415,6 +415,25 @@ Families used more than once within a 20-article window, from the backfill of 28
 
 ## Entries
 
+### 2026-12-23 · access-holdings-the-man-who-ate-the-buffet
+
+Published 23 December 2026 from the editor's draft "The Man Who Ate the Buffet" (five-page PDF dated 22 December), rewritten at the editor's request for varied sentence structure and fresh anecdotes. Reviewed under standard v6.6.
+
+- **Type and rating:** Note, banking, Access Holdings Plc (ACCESSCORP). WATCH at ₦23.10 (21 December 2026 close); fair value ₦31 base, ₦13 bear, ₦53 bull; preferred entry ₦20 or below; horizon 12 to 24 months; review by 31 March 2027. The unpublished September draft had ₦46 and Accumulate.
+- **Entry route:** third-person social type, the gentleman at the hotel buffet (the editor's opening, rewritten).
+- **Narrative shape and ending:** buffet; the man who ate an aeroplane and RBS; acquisitions; profit without a dividend; the 10 per cent subsidiary limit; tangible book valuation; verdict. Ends with the editor's empire line, then the gentleman at his table.
+- **Hero concept:** the editor's AI-generated painting of a man in a navy suit with bank buildings rising from a plate of jollof.
+- **Cultural guests and historical episodes:** Michel Lotito, "Monsieur Mangetout" (aeroplane flagged as unverified); RBS and ABN Amro, 2007 and 2008.
+- **Quotations:** "two lever arch folders and a CD" (Financial Services Authority report, December 2011, via City A.M.).
+- **Nigerian social types:** the buffet gentleman; the shareholder whose phone hasn't buzzed; paying school fees with a plot of land; the sachet of pure water.
+- **First-person holdings:** none mentioned.
+- **Stock-chart treatment:** sparse series, six dated closes from end-2021 to 21 December 2026, naira and US cent panels, price only. Replace with a verified daily series when available.
+- **Memorable phrases:** "I have had more paperwork with a fridge"; "here come the bananas"; "the longest walk in the room"; "It won't buy the sachet"; "pay school fees with a plot of land".
+- **Analogies and metaphor families:** one conceit, eating and digestion, for acquisitions and integration. The dinner family is retired for costs and dilution; the conceit is kept here as the editor's title and hero and is spent with this piece.
+- **Freshness check:** the buffet had appeared once, in passing (the-naira-is-not-a-footnote-in-your-valuation, hot money). Removed from the draft: the shareholder "waiting for dinner" (close to UBA's "larger dining table", 2 August 2026, and Zenith's dinner table), "another invoice" (billing), "magical wallet" (magic) and "The CBN has interrupted lunch".
+- **Advisory items left as written:** about 1,900 words of prose, just above the Standard range. Paragraph-final short-sentence ratio 0.47, the comic register. Company filings and NGX pages could not be opened; headline figures were checked against press reports.
+- **Corrections record:** no numbers changed. Added: the company's reason for the missing dividend, the 18 December AT1 decision, the reported exit from a foreign subsidiary, the dollar price record, the growth of costs against income in naira, and the two-year return arithmetic behind the Watch rating.
+
 ### 2026-12-22 · cbn-coward-contract-abeg-dont-refund-me
 
 Published 22 December 2026 from the editor's draft "Abeg, Don't Refund Me" (four-page PDF of the same day), rewritten at the editor's request to be funnier, in the Lokoja Contrarian's high British register with Tim Dowling-style domestic self-deprecation in a Nigerian setting, and retitled for search on "CBN coward contract". Reviewed under standard v6.6 with a claim-by-claim check.
