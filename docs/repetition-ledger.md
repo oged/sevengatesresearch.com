@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-23 · briefing/2026-12-23
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6.
+- **Entry route:** First gas is targeted for 2031, giving a concrete delivery horizon to the newly announced floating LNG investment commitment and domestic LPG allocation.
+- **Shape:** Five ranked developments: UTM FLNG's investment decision, wet-gas supply and planned product mix; partial Nigeria-Niger border closures and newly documented rights abuses; a tanker strike near Basrah, dated crude futures prices and progress on the proposed UN shipping mechanism; the Conference Board's weaker December confidence survey; Moonshot's newly released Flash model and announced future API pricing. Three numbers and the conditional safe-passage scenario close the edition.
+- **Visual:** A proportional annular chart shows design output of 1.8 million tonnes annually, comprising 1.5 LNG (83.3%) and 0.3 natural gas liquids (16.7%). The surrounding labels record planned feedgas of approximately 200 MMscf/d, the $2.5bn project value and first gas targeted for Q2 2031. Canvas, Ink, Brass, Travertine, Parchment and Slate, category colours without green or red. Responsive compositions preserve all labels and note design values and dates.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Forced displacement and security risks treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Recent 20 entries and permanent register checked, including the 22 December research article revision. FLNG concerns an investment decision and product allocation rather than the December methanol framework, existing refinery ownership or AKK commissioning. The border closure and HRW findings are new to the rolling brief. Gulf coverage advances to an official Basrah tanker incident, reported current settlements and the fertiliser mechanism talks, rather than the previous Saudi export release or Jazan casualty report. US indicators address demand perceptions rather than inflation or lending rates. Moonshot addresses advertised inference pricing and upcoming API access rather than export controls or live video capability. The annular product split differs from recent comparative bar, stacked-count and connected-dot charts.
+- **Evidence limits:** NNPC provides design capacity, targeted milestones and planned LPG destination, not achieved output, financing closure or the LPG-only tonnage. Security officials' allegations about militant exploitation are attributed, not evidence against affected people as a group. UKMTO's incident report is third-party based; the UN scheme awaits political agreement; crude futures quotes refer to the stated times, not guaranteed cargo realisation prices. The US confidence survey is preliminary; its November prior reading is revised. Moonshot's API prices are announced terms, API access and weights pending and benchmarks developer-authored.
+
+
 ### 2026-12-22 · briefing/2026-12-22
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6.
