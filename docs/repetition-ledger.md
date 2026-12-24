@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-24 · briefing/2026-12-24
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6.
+- **Entry route:** A small fractional ownership gap corresponds to a substantial number of refinery shares. The article calculates the gap against the amended minimum using the disclosed float and issued shares at listing.
+- **Shape:** Five ranked developments: Dangote Refinery's regulatory compliance plan; extension of the US-China trade truce with unresolved chip and minerals licensing; US November PCE inflation and real consumption; the first holiday pause in Ukraine after deadly strikes; and Kenya's completion of its Ebola countdown. Three numbers and a conditional chip and rare-earth licensing settlement close the edition.
+- **Visual:** A precisely scaled 0–10% threshold ruler shows 9.885845% qualifying free float and a separate magnified 9.80–10.00% interval, with the shortfall of 0.114 percentage points indicated. The figure calculates 143,217,227 extra qualifying shares using the next whole share above 10% of the 125,458,915,901 issued shares, assuming the denominator and qualifying holdings are unchanged. Canvas, Ink, Brass, Travertine, Parchment and Slate; category colours without green or red. The desktop and mobile formats preserve scales, labels, dates and conditionality.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Loss of life, conflict and infectious disease are handled seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Checked the recent twenty entries, permanent register and the 24 December minerals and 23 December Access Holdings research entries. The refinery story concerns a newly disclosed qualifying float and future regulation, distinct from the IPO, valuation, supply or floating LNG coverage. The US-China item advances from congressional passage to the newly extended bilateral agreement and contingent retaliation. PCE is the realised price and expenditure release after the prior confidence survey, rather than a repetition of CPI or producer prices. Ukraine moves from ceasefire proposals and the bridge disruption to the first agreed pause taking effect following new strikes. Kenya's outbreak milestone differs from the DRC vaccine trial and treatment-access coverage. The full-scale threshold ruler with explicit magnification and exact share arithmetic differs from the recent annulus, FX gap bars, election stacks, solar dot plot and budget columns.
+- **Evidence limits:** The float count is as disclosed at admission, and the calculated 143.2 million gap assumes unchanged share capital and qualifying holdings; the company has announced no sale, issuance, final compliance plan or confirmed remediation deadline. The trade extension awaits implementation notices, and reported possible new Chinese export restrictions are unconfirmed. November PCE estimates are subject to revision. The ceasefire has taken effect according to Russia and reporting; sustained compliance remains unverified. Kenya's figures are WHO-reported; regional transmission continues, and the milestone is not global eradication.
+
+
 ### 2026-12-23 · briefing/2026-12-23
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6.
