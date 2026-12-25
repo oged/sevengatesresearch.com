@@ -64,6 +64,13 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
     summary: "Data demand and a repaired balance sheet support the case. Energy costs and capex decide how much growth reaches shareholders.",
   },
   {
+    slug: "nestle-nigeria",
+    ticker: "NESTLE",
+    name: "Nestlé Nigeria",
+    sector: "Consumer goods",
+    summary: "Maggi, Milo and Golden Morn came through the currency shock and profit is back. Parent-company debt, cash conversion and a full share price decide what reaches minority shareholders.",
+  },
+  {
     slug: "okomu",
     ticker: "OKOMUOIL",
     name: "Okomu Oil Palm",
