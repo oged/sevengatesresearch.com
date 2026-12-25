@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-25 · briefing/2026-12-25
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6, 753 editorial words, five-minute read.
+- **Entry route:** Japan's incremental financing requirement gives a concrete comparison before Nigeria's scheduled 2027 budget presentation.
+- **Shape:** Five ranked developments: Japan's cabinet-approved fiscal draft; Nigerian Christmas Eve equity prices, turnover and scheduled budget presentation; Saudi defence diplomacy in Beijing; the US president's newly stated intention to sign the chip bill; Nepal's revised August flood death toll. The closing names observable tests of regional energy and shipping security.
+- **Visual:** One segmented funding strip, exactly proportional to the ¥29.3495 trillion increase in Japan's initial general-account budgets: ¥16.026 trillion (54.6%) tax and stamp receipts, ¥3.3955 trillion (11.6%) other receipts and ¥9.928 trillion (33.8%) new bond proceeds. The chart shows both budget totals and notes rounding and supplementary-budget exclusion. Separate responsive compositions use Canvas, Ink, Brass, Travertine and Slate; no green or red.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Flood deaths and conflict treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Last 20 entries and permanent retirement register checked before and after drafting. Japan's initial-budget funding composition differs from the Nigerian appropriation allocation columns and recent threshold ruler, annulus and market-premium bars. NGX coverage concerns a realised trading session rather than yesterday's potential float remedy. Saudi diplomacy is a new event rather than another production or strike report. The chip item advances to the president's stated commitment, not a repetition of congressional passage or the tariff-truce announcement. Nepali coverage addresses legal recognition and family recovery after an older disaster. No retired construction, reused joke or quotation.
+- **Evidence limits:** Japanese figures are cabinet-approved proposed allocations against prior initial budget, excluding supplementary spending; no actual expenditure or enacted budget implied. GTI and Nairametrics agree on ASI, capitalisation and rounded traded value; GTI's narrative corrects its summary-table typo in the closing index and states market breadth. Market-cap changes are repricing, not cash proceeds or total return. State House gives a scheduled presentation, not legislative approval. Beijing communiques disclose no new contract; supply and shipping transmission is conditional. Trump's intended signature is reported, not an enacted measure at cut-off. Reuters cites Nepal's disaster authority; the death-count revision relates to August and is not a new weather event. Dated direct official links and attributable reporting used; no claim of direct access to Nepal's underlying updated register.
+
+
 ### 2026-12-24 · briefing/2026-12-24
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6.
