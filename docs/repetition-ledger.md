@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-26 · briefing/2026-12-26
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read.
+- **Entry route:** Calabar's Christmas Day deaths and the practical requirement to deliver food relief safely, with the existing lean-season assessment providing separate population-level context.
+- **Shape:** Five ranked developments: the Calabar investigation and food-insecurity forecast; December Treasury bill issuance and the latest auction; the contested maritime orders east of Taiwan; China's 2027 fiscal priorities; and OpenAI's updated internal research activity metrics. Closing names funded household assistance and delivery arrangements as evidence that could change the outlook.
+- **Visual:** Two precisely proportional zero-based bars on a common 0 to 40 million people scale compare the October to December 2026 estimate (26.8m) and June to August 2027 projection (33.5m). A hatched Brass outline marks the projection, with the derived increase of 6.7m or 25 per cent. The chart specifies 26 states plus FCT, Phase 3 or worse, dates, source and conditionality. Separate desktop and mobile compositions use Canvas, Ink, Brass, Parchment, Travertine and Slate, and were inspected at display scale.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Deaths and hardship treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Last 20 entries and permanent retirement register checked against final copy. The lead concerns safe aid distribution and a dated lean-season projection rather than a repeat of Nepal's revised death toll. Treasury bills use December totals and the 23 December auction, advancing earlier auction coverage. Taiwan concerns competing civilian maritime instructions, not earlier elections or equity selloffs. China covers a new fiscal work conference rather than November production or lending rates. AI covers measured research inputs and outputs rather than chip policy, benchmarks or advertised model pricing. The hatched projection bar with explicit geographic scope differs from yesterday's funding strip. No reused joke or retired construction.
+- **Evidence limits:** The death and injury totals are preliminary under the force statement; police and State House describe the distribution circumstances differently, so the trigger remains under investigation. Food-security figures are rounded assessment estimates and a conditional projection for 26 states plus the FCT; no individual causal link to Calabar inferred. Treasury bill volumes are attributed to Nairametrics and FMDA, while CBN's 23 December rates are corroborated; the primary table's displayed scale for volumes is inconsistent and is not used for those totals. Gross allotment includes refinancing; stop rates are discount rates. Taiwan's bulletin gives overall activity, not exercise-specific counts; no actual commercial diversion claimed. China's conference sets policy intent without final spending or deficit figures. OpenAI's figures are provider-reported and API list-price values exclude internal cost and customer spending; experiments are activity rather than proven scientific outcomes.
+
+
 ### 2026-12-25 · briefing/2026-12-25
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6, 753 editorial words, five-minute read.
