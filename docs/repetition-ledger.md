@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-27 · briefing/2026-12-27
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read.
+- **Entry route:** October's improved billing ratio is reconciled with the virtually unchanged cash collected per unit of monetary value received by Nigerian DisCos.
+- **Shape:** Five ranked developments: Nigeria's October electricity commercial performance; the fresh Bauchi crowd crush and public-event safety; the Chinese industrial profit release and contribution from electronics; missiles striking Kyiv after the holiday ceasefire alongside the proposed OSCE chairs; and Ant's newly announced open-weight model and hosting requirements. The closing names monitored protection of civilian infrastructure and commercial shipping.
+- **Visual:** Two matched metric panels on common zero-to-100-naira scales compare aggregate monthly billed and collected values as shares of value received in September and October. Billing increases from ₦79.31 to ₦81.84 per ₦100, while collections are ₦65.35 and ₦65.33. The cash total falls from ₦222.86bn to ₦216.60bn (2.8%). Ink and Brass identify months rather than outcomes. Canvas, Parchment, Travertine and Slate frame distinct desktop and phone compositions, both opened and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Deaths, injury and war treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Latest twenty entries and permanent register checked against final prose. Electricity concerns regulated monetary conversion rather than the 20 December solar-generation share. Bauchi is a new, separate event with a different venue, official response and specific admissions-control recommendation, not a repeat of the Calabar food-security projection. China examines a new profit release and electronic-sector contribution, not yesterday's fiscal conference. Ukraine advances to observed post-pause attacks and a proposed monitoring institution. AI concerns an open-weight architecture and local hosting economics rather than OpenAI's internal experiment activity. The matched pair of ratio panels differs from the previous food-security estimate/projection bars and fiscal funding strip.
+- **Evidence limits:** NERC monthly aggregates cover energy value, bills and collections; they are not matched invoices or a supplier debt schedule. Its distinct recovery-efficiency metric is not confused with the derived aggregate cash ratio. Bauchi figures come from the governor and police as reported, with investigation pending and final toll unconfirmed. China's figures cover industrial enterprises above the official revenue threshold; the electronics contribution comes from NBS commentary and its approximately 68% share is derived. Ukraine casualty and outage numbers are attributed; ceasefire violation claims are disputed. OSCE chair proposals remain subject to the silence procedure. Model parameters and licence are developer claims; Artificial Analysis' cost and time results were unavailable at the cutoff.
+
+
 ### 2026-12-26 · briefing/2026-12-26
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read.
