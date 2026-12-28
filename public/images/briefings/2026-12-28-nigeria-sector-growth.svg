@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="440" viewBox="0 0 792 440" role="img" aria-labelledby="title desc">
+<title id="title">Nigeria’s slower employment-intensive sectors</title>
+<desc id="desc">Annual real GDP growth in Q3 2026, finance and insurance 18.26%, information and communication 13.53%, agriculture 3.38%, manufacturing 3.27%, trade 2.51%, national growth 4.99%.</desc>
+<rect width="792" height="440" fill="#FBF8F1"/>
+<rect x="1" y="1" width="790" height="438" fill="none" stroke="#1A1F24" stroke-width="2"/>
+<rect x="0" y="0" width="792" height="6" fill="#A67C3D"/>
+<text x="24" y="31" font-family="Arial, sans-serif" font-size="11" fill="#46504F" font-weight="bold" text-anchor="start">SEVEN GATES RESEARCH  /  FIGURE 1</text>
+<text x="24" y="65" font-family="Georgia, serif" font-size="30" fill="#1A1F24" font-weight="bold" text-anchor="start">Growth is uneven across Nigeria’s industries</text>
+<text x="24" y="90" font-family="Arial, sans-serif" font-size="15" fill="#46504F" font-weight="normal" text-anchor="start">Real GDP growth, Q3 2026 compared with Q3 2025</text>
+<rect x="12" y="227" width="768" height="34" rx="3" fill="#F4F0E8"/>
+<rect x="12" y="271" width="768" height="34" rx="3" fill="#F4F0E8"/>
+<rect x="12" y="315" width="768" height="34" rx="3" fill="#F4F0E8"/>
+<line x1="258.0" y1="122" x2="258.0" y2="348" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="258.0" y="114" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="middle">0%</text>
+<line x1="379.5" y1="122" x2="379.5" y2="348" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="379.5" y="114" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="middle">5%</text>
+<line x1="501.0" y1="122" x2="501.0" y2="348" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="501.0" y="114" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="middle">10%</text>
+<line x1="622.5" y1="122" x2="622.5" y2="348" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="622.5" y="114" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="middle">15%</text>
+<line x1="744.0" y1="122" x2="744.0" y2="348" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="744.0" y="114" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="middle">20%</text>
+<line x1="379.257" y1="122" x2="379.257" y2="348" stroke="#1A1F24" stroke-dasharray="3 4" stroke-width="1.6"/>
+<text x="244" y="159" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="end">Finance &amp; insurance</text>
+<rect x="258" y="143.0" width="443.718" height="22" rx="1" fill="#1A1F24"/>
+<text x="709.7180000000001" y="159" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">18.26%</text>
+<text x="244" y="203" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="end">Information &amp; communication</text>
+<rect x="258" y="187.0" width="328.779" height="22" rx="1" fill="#1A1F24"/>
+<text x="594.779" y="203" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">13.53%</text>
+<text x="244" y="247" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="end">Agriculture</text>
+<rect x="258" y="231.0" width="82.134" height="22" rx="1" fill="#A67C3D"/>
+<text x="392" y="247" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">3.38%</text>
+<text x="244" y="291" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="end">Manufacturing</text>
+<rect x="258" y="275.0" width="79.461" height="22" rx="1" fill="#A67C3D"/>
+<text x="392" y="291" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">3.27%</text>
+<text x="244" y="335" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="end">Trade</text>
+<rect x="258" y="319.0" width="60.993" height="22" rx="1" fill="#A67C3D"/>
+<text x="392" y="335" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">2.51%</text>
+<text x="24" y="367" font-family="Arial, sans-serif" font-size="14" fill="#1A1F24" font-weight="bold" text-anchor="start">Dashed line: national growth 4.99%.</text>
+<text x="24" y="388" font-family="Arial, sans-serif" font-size="14" fill="#46504F" font-weight="normal" text-anchor="start">Brass sectors: over 54% of real GDP combined.</text>
+<text x="24" y="414" font-family="Arial, sans-serif" font-size="12" fill="#46504F" font-weight="normal" text-anchor="start">Source: CPPE policy brief, 1 Dec 2026; NBS Q3 2026. Selected sector growth rates are not additive.</text>
+</svg>

@@ -20,6 +20,18 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-28 · briefing/2026-12-28
+
+- **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read, about 764 editorial words.
+- **Entry route:** CPPE's new conditional 2027 GDP outlook is assessed against the sector distribution of observed third-quarter growth and the latest CBN employment diffusion index.
+- **Shape:** Five ranked developments: Nigerian growth and electoral fiscal risk; Trump's changed position on signing the US chip-control bill; Sunday's disclosure of a 5 December direct-talks proposal to Iran; today's Bank of Japan publication of December meeting opinions; and Cameroon's concert crush and official investigation. The closing specifies confirmed negotiations, maritime access and changes in vessel movements and insurance terms.
+- **Visual:** Five precisely proportional horizontal bars on a common 0 to 20 per cent scale compare Q3 annual real growth by selected Nigerian sectors. Finance and insurance (18.26%) and information and communication (13.53%) use Ink; agriculture (3.38%), manufacturing (3.27%) and trade (2.51%) use Brass, with an exact national 4.99% reference marker. CPPE reports the latter three together represent over 54% of real GDP. Desktop and mobile compositions use the approved palette and were rendered and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Deaths, injuries and conflict are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** The last 20 entries, permanent register and final draft were compared. GDP sector distribution replaces yesterday's power-sector cash-conversion test. Chip legislation advances from the previously reported intention to sign to Sunday's changed position, with enactment contingent on the constitutional mechanism. Iran covers a newly disclosed diplomatic message rather than yesterday's Ukraine truce. Japan concerns newly released monetary deliberations rather than the cabinet's budget or the prior vote. Cameroon is a separate new venue and official investigation; no victims or incidents conflated. The sector chart's common benchmark differs from the previous electricity ratio panels. No reused joke, quote or retired construction.
+- **Evidence limits:** The Sunday CPPE outlook is attributed to dated reporting; the sector data come from CPPE's own 1 December policy brief and the NBS release catalogue, and the CBN composite survey is a diffusion index, not a GDP or jobs growth rate. The chip bill has passed Congress but had not yet become law at cutoff; Trump's agricultural claim is unconfirmed. The Iran overture is sourced to Axios's account of a written message and Reuters' official source, not an announced agreement. Japanese meeting opinions are anonymous summaries, with the vote taken on 18 December. The Cameroon toll and inquiry are attributed to the Prime Minister's Office; witness accounts are not findings of responsibility.
+
+
 ### 2026-12-27 · briefing/2026-12-27
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read.
