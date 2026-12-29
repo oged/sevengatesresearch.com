@@ -20,6 +20,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-29 · briefing/2026-12-29
+
+- **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 725 editorial words.
+- **Entry route:** Final spectrum clearance and the disclosed consideration set a concrete investment hurdle for network deployment and capacity utilisation.
+- **Shape:** Five ranked developments: MTN Nigeria's final spectrum approval and payment schedule; US military strikes on Havana and disputed justification; today's oil price recovery and new tanker incidents; Singapore's newly filed AI-server charges; and police confirmation of fatalities in northern Mozambique. The ending identifies Caribbean commercial shipping disruption as an additional potential source of risk.
+- **Visual:** A 100% proportional stacked strip allocates the approximate ₦754bn consideration between 2026 (30%, ₦226.2bn) and 2027 (70%, ₦527.8bn). Ink and Brass identify periods; the separate network deployment cost is explicitly excluded. Both desktop and mobile versions use Canvas, Ink, Brass, Travertine and Slate and were rendered and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Conflict and civilian deaths are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Latest twenty entries and permanent register reviewed before and against final prose. The domestic story concerns final spectrum rights and the payment commitment rather than GDP forecasts, electricity collections, refinery float or LNG construction. Havana is a new military operation; the oil item moves from the prior reported negotiating overture to Tehran's response, new tanker incidents and this morning's price. AI moves from a US legislative vote to a distinct Singapore enforcement event. Mozambique is a separate conflict with fresh police confirmation and dated humanitarian context. The payment schedule shows a single transaction's allocation across years, rather than GDP comparison bars or the earlier Japanese budget incremental funding sources. No reused humour or retired language.
+- **Evidence limits:** Spectrum rights and stated price are from the NGX filing; the parent company's 30% payment and 200MHz contiguous block are reported from its 28 December disclosure, with amounts derived from an approximate total. Network deployment, traffic and returns remain prospective. Claims of weapons destruction and the asserted threat are attributed, as are Cuban statements. Oil is a timestamped futures quote. Singapore criminal charges are allegations rather than verdicts. OCHA displacement data predate the Christmas attack and are separate from the latest casualties.
+
 ### 2026-12-28 · briefing/2026-12-28
 
 - **Type:** Daily Brief, no investment rating; checked against master v6.6, five-minute read, about 764 editorial words.
