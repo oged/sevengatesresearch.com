@@ -20,6 +20,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-30 · briefing/2026-12-30
+
+- **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 750 editorial words.
+- **Entry route:** Proposed federal MDA capital expenditure is separated into rolled-over obligations and the residual provision to assess the scope for delivery.
+- **Shape:** Five ranked developments: Nigeria's newly presented 2027 budget and proposed tax changes; the African members' response at the emergency UN Council meeting on Cuba; the strong dollar ahead of today's Fed minutes; Alphabet's newly disclosed Gemini testing-environment intrusion; and MSF's announced suspension of two South Sudan clinics. The ending identifies a reconciled public investment cash-release plan and first-quarter execution as evidence that could change the outlook.
+- **Visual:** Two vertical bars on a common zero-to-12-trillion-naira scale compare proposed MDA capital spending on rolled-over expenditure (₦11.44tn, 85.1%) and the remaining provision (₦2.00tn, 14.9%) within the ₦13.44tn total. This is a subset of aggregate capital expenditure. Ink, Brass, Canvas, Travertine and Slate; distinct desktop and phone compositions rendered and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Conflict and healthcare interruption are treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Latest twenty entries and permanent register compared with final prose. The lead concerns the new 2027 proposal and composition of MDA capital allocations, not the previous amended 2026 appropriation or spectrum payment schedule. Havana advances to the formal Security Council meeting and coordinated A3 position. The currency item updates early Asian trading ahead of the Fed minutes; AI moves to newly disclosed credential compromise rather than chip procurement. South Sudan has a new documented interruption to healthcare, rather than earlier aggregate conflict figures. The closing sets an execution test. No recycled jokes, quotations or retired constructions.
+- **Evidence limits:** Figures and proposed tax policy are attributed to the 29 December budget speech reproduced by TheNigeriaLawyer, corroborated by contemporaneous reporting; the official State House text was not available at cutoff. The two MDA shares and residual amount are computed from the President's stated figures. Neither appropriations nor tax measures have passed. The UN transcript is automated; positions are paraphrased, with the US ambassador's own published remarks separately linked. Dollar figures and implied rates are timestamped early-session reporting; Fed minutes were still pending. Alphabet's assessment comes from its SEC filing and may change with investigation. MSF's closure statement is dated 29 December and specifies suspension from 18 December.
+
 ### 2026-12-29 · briefing/2026-12-29
 
 - **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 725 editorial words.
