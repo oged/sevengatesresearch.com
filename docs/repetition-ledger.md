@@ -20,6 +20,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2026-12-31 · briefing/2026-12-31
+
+- **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 780 editorial words.
+- **Entry route:** Reconcile the central bank's growth and inflation outlook, based on an earlier fiscal framework, with the newly proposed federal budget deficit.
+- **Shape:** Five ranked developments: Nigeria's new CBN projections and differing fiscal vintages; the newly released Federal Reserve minutes and AI investment demand; China's December manufacturing production and orders divergence; disputed cross-border military claims and new displacement in Sudan; and the reported AI training-rights dispute. Ending identifies a sustained slowdown in US data-centre investment and observable indicators that could alter rate expectations.
+- **Visual:** Two monthly line series showing China's manufacturing PMI production and new orders subindices for all twelve months of 2026, on a labelled 48–52 index scale with the neutral 50 line marked. December endpoints are 51.2 and 49.3. The source is China's NBS 31 December 2026 Table 1. Canvas, Ink, Brass, Travertine and Slate, with separate responsive compositions rendered and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Conflict and displacement treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Last twenty entries and permanent register compared against final draft. Nigeria's new outlook concerns two different projection vintages rather than yesterday's MDA rollovers. Fed minutes advance from the anticipated release to published deliberations, especially the investment-demand channel. China's fresh monthly PMI release and line series are distinct from the earlier industrial profit and output reports. Sudan concerns a new border escalation and documented displacement, rather than yesterday's healthcare suspension in South Sudan. AI moves from credential compromise to a separately reported training-rights dispute. No reused jokes, quotations or retired constructions.
+- **Evidence limits:** CBN growth, inflation, oil and fiscal figures are forecasts or estimates, not actual outcomes; the budget remains a proposal. The deficit difference is arithmetic across forecast vintages, not demonstrated incremental borrowing. Fed minutes describe conditional anonymous deliberations, not future decisions. PMI subindices are diffusion indices, not quantities or growth rates; economic transmission is conditional. Sudan border allegations remain disputed and humanitarian assistance comparisons cover distinct months rather than the newly displaced group. AI allegations are attributed to reporting; Musk's account does not establish the underlying facts or contract terms.
+
 ### 2026-12-30 · briefing/2026-12-30
 
 - **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 750 editorial words.
