@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 460" width="375" height="460" role="img" aria-labelledby="title desc">
+<title id="title">Nigeria’s 2026 equity rally varied sharply by sector</title>
+<desc id="desc">Annual nominal NGX price index changes: oil and gas +108.85%, industrial goods +105.47%, banking +53.53%, All-Share Index +52.33%, consumer goods +0.43%, insurance −5.55%.</desc>
+<metadata>Source: Nigerian Exchange Daily Official List dated 31 December 2025; Nairametrics closing index levels 31 December 2026 and Guardian year-end report 31 December 2026; retrieved 1 January 2027. Nominal NGN price indices, not total returns. Calculation: (end / start - 1) * 100. Raw pairs: [('Oil &amp; gas', 2670.24, 5576.84), ('Industrial goods', 5676.48, 11663.58), ('Banking', 1515.85, 2327.3), ('All-Share Index', 155613.03, 237048.03), ('Consumer goods', 3975.48, 3992.61), ('Insurance', 1189.32, 1123.35)]</metadata>
+<rect width="375" height="460" fill="#FBF8F1"/>
+<rect width="375" height="5" fill="#1A1F24"/>
+<text x="17.00" y="28.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" text-anchor="start">SEVEN GATES RESEARCH  /  FIGURE 1</text>
+<text x="17.00" y="56.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">Nigeria’s equity rally</text>
+<text x="17.00" y="82.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">varied sharply by sector</text>
+<text x="17.00" y="104.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">2026 NGX price index change, nominal NGN (%)</text>
+<rect x="13" y="258" width="349" height="34" rx="3" fill="#F4F0E8"/>
+<line x1="148.77" y1="137.00" x2="148.77" y2="370.00" stroke="#46504F" stroke-width="1.1"/>
+<text x="148.77" y="130.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="middle">0%</text>
+<line x1="212.62" y1="137.00" x2="212.62" y2="370.00" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="212.62" y="130.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="middle">50%</text>
+<line x1="276.46" y1="137.00" x2="276.46" y2="370.00" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="276.46" y="130.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="middle">100%</text>
+<text x="17.00" y="162.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">Oil &amp; gas</text>
+<line x1="148.77" y1="158.00" x2="287.76" y2="158.00" stroke="#1A1F24" stroke-width="2.5"/>
+<circle cx="287.76" cy="158" r="4.5" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="162.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">+108.85%</text>
+<text x="17.00" y="201.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">Industrial goods</text>
+<line x1="148.77" y1="197.00" x2="283.45" y2="197.00" stroke="#1A1F24" stroke-width="2.5"/>
+<circle cx="283.45" cy="197" r="4.5" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="201.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">+105.47%</text>
+<text x="17.00" y="240.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">Banking</text>
+<line x1="148.77" y1="236.00" x2="217.12" y2="236.00" stroke="#1A1F24" stroke-width="2.5"/>
+<circle cx="217.12" cy="236" r="4.5" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="240.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">+53.53%</text>
+<text x="17.00" y="279.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="start">All-Share Index</text>
+<line x1="148.77" y1="275.00" x2="215.59" y2="275.00" stroke="#A67C3D" stroke-width="2.5"/>
+<circle cx="215.59" cy="275" r="4.5" fill="#A67C3D" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="279.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">+52.33%</text>
+<text x="17.00" y="318.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">Consumer goods</text>
+<line x1="148.77" y1="314.00" x2="149.32" y2="314.00" stroke="#1A1F24" stroke-width="2.5"/>
+<circle cx="149.32" cy="314" r="4.5" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="318.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">+0.43%</text>
+<text x="17.00" y="357.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">Insurance</text>
+<line x1="148.77" y1="353.00" x2="141.68" y2="353.00" stroke="#46160F" stroke-width="2.5"/>
+<circle cx="141.68" cy="353" r="4.5" fill="#46160F" stroke="#FBF8F1" stroke-width="1"/>
+<text x="358.00" y="357.00" fill="#46160F" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="end">−5.55%</text>
+<line x1="17.00" y1="386.00" x2="358.00" y2="386.00" stroke="#C6BFAE" stroke-width="1"/>
+<text x="17.00" y="404.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="start">Source: NGX 31 Dec 2025 official list;</text>
+<text x="17.00" y="417.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="start">Nairametrics / Guardian, 31 Dec 2026;</text>
+<text x="17.00" y="430.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" text-anchor="start">Seven Gates calculations. Excludes dividends.</text>
+</svg>

@@ -20,6 +20,17 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2027-01-01 · briefing/2027-01-01
+
+- **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 779 editorial words.
+- **Entry route:** Test the year-end NGX headline gain against dispersion by sector and the contribution of a major new listing to market capitalisation.
+- **Shape:** Five ranked developments: Nigeria's final equity session and annual sector dispersion; the CBN's revised conditional localisation deadline; the oil futures settlement and incoming US copper tariff; eastern Congo's newly announced pause and health response; and the US agencies' identification of vulnerable cryptographic methods. The closing tests the equity revaluation against audited corporate cash flow and debt service.
+- **Visual:** A zero-referenced lollipop chart on a common nominal naira percentage scale, showing the ASI and five sector price indices. Endpoints from the NGX 31 December 2025 official list and the 31 December 2026 reported closing data, calculated to two decimals. Canvas, Ink, Brass, Travertine, Slate and semantic Oxblood for the insurance decline. Both compositions rendered and inspected.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None. Conflict and Ebola treated seriously.
+- **Memorable phrase:** None deliberately introduced.
+- **Freshness check:** Latest twenty entries and permanent register compared against final text. The annual NGX sector dispersion advances beyond the Christmas Eve trading session; today's CBN extension changes the timetable discussed in earlier localisation research. Oil uses the final same-contract March settlement and the newly effective copper measure. Congo advances from an earlier proposed trial to the announced formal pause; the AI story identifies particular cryptographic methods following the earlier warning. No reused humour, quotations or retired constructions.
+- **Evidence limits:** Official 2025 endpoints and reported 2026 closes support the computed price changes; a conflicting broker percentage was rejected on arithmetic grounds. Sector price indices are not total returns or contribution weights, and a new listing's market value is not investor profit. The new CBN circular was unavailable; attributed reporting and the original 15 June circular are linked. Brent compares the same contract and oil revenue effects depend on volumes and remittances. The tariff applies to specified products. The Congo pause is an announcement, without evidence of compliance at cutoff. NSA's assessment is unchanged and does not establish actual compromise.
+
 ### 2026-12-31 · briefing/2026-12-31
 
 - **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 780 editorial words.

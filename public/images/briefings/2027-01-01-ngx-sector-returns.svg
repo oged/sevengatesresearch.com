@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 425" width="792" height="425" role="img" aria-labelledby="title desc">
+<title id="title">Nigeria’s 2026 equity rally varied sharply by sector</title>
+<desc id="desc">Annual nominal NGX price index changes: oil and gas +108.85%, industrial goods +105.47%, banking +53.53%, All-Share Index +52.33%, consumer goods +0.43%, insurance −5.55%.</desc>
+<metadata>Source: Nigerian Exchange Daily Official List dated 31 December 2025; Nairametrics closing index levels 31 December 2026 and Guardian year-end report 31 December 2026; retrieved 1 January 2027. Nominal NGN price indices, not total returns. Calculation: (end / start - 1) * 100. Raw pairs: [('Oil &amp; gas', 2670.24, 5576.84), ('Industrial goods', 5676.48, 11663.58), ('Banking', 1515.85, 2327.3), ('All-Share Index', 155613.03, 237048.03), ('Consumer goods', 3975.48, 3992.61), ('Insurance', 1189.32, 1123.35)]</metadata>
+<rect width="792" height="425" fill="#FBF8F1"/>
+<rect width="792" height="5" fill="#1A1F24"/>
+<text x="32.00" y="28.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="start">SEVEN GATES RESEARCH  /  FIGURE 1</text>
+<text x="32.00" y="64.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="start">Nigeria’s equity rally varied sharply by sector</text>
+<text x="32.00" y="91.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">2026 NGX price index change, nominal NGN (%)</text>
+<rect x="28" y="243" width="736" height="34" rx="3" fill="#F4F0E8"/>
+<line x1="276.08" y1="122.00" x2="276.08" y2="355.00" stroke="#46504F" stroke-width="1.1"/>
+<text x="276.08" y="115.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0%</text>
+<line x1="431.46" y1="122.00" x2="431.46" y2="355.00" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="431.46" y="115.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">50%</text>
+<line x1="586.85" y1="122.00" x2="586.85" y2="355.00" stroke="#C6BFAE" stroke-width="0.7"/>
+<text x="586.85" y="115.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">100%</text>
+<text x="32.00" y="147.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Oil &amp; gas</text>
+<line x1="276.08" y1="143.00" x2="614.35" y2="143.00" stroke="#1A1F24" stroke-width="3"/>
+<circle cx="614.35" cy="143" r="6" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="147.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">+108.85%</text>
+<text x="32.00" y="186.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Industrial goods</text>
+<line x1="276.08" y1="182.00" x2="603.85" y2="182.00" stroke="#1A1F24" stroke-width="3"/>
+<circle cx="603.85" cy="182" r="6" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="186.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">+105.47%</text>
+<text x="32.00" y="225.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Banking</text>
+<line x1="276.08" y1="221.00" x2="442.43" y2="221.00" stroke="#1A1F24" stroke-width="3"/>
+<circle cx="442.43" cy="221" r="6" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="225.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">+53.53%</text>
+<text x="32.00" y="264.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">All-Share Index</text>
+<line x1="276.08" y1="260.00" x2="438.70" y2="260.00" stroke="#A67C3D" stroke-width="3"/>
+<circle cx="438.70" cy="260" r="6" fill="#A67C3D" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="264.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">+52.33%</text>
+<text x="32.00" y="303.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Consumer goods</text>
+<line x1="276.08" y1="299.00" x2="277.41" y2="299.00" stroke="#1A1F24" stroke-width="3"/>
+<circle cx="277.41" cy="299" r="6" fill="#1A1F24" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="303.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">+0.43%</text>
+<text x="32.00" y="342.00" fill="#1A1F24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Insurance</text>
+<line x1="276.08" y1="338.00" x2="258.83" y2="338.00" stroke="#46160F" stroke-width="3"/>
+<circle cx="258.83" cy="338" r="6" fill="#46160F" stroke="#FBF8F1" stroke-width="1"/>
+<text x="760.00" y="342.00" fill="#46160F" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">−5.55%</text>
+<line x1="32.00" y1="371.00" x2="760.00" y2="371.00" stroke="#C6BFAE" stroke-width="1"/>
+<text x="32.00" y="390.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Source: NGX 31 Dec 2025 official list; Nairametrics / Guardian, 31 Dec 2026;</text>
+<text x="32.00" y="407.00" fill="#46504F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Seven Gates calculations. Excludes dividends.</text>
+</svg>
