@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="417" viewBox="0 0 792 417" role="img" aria-labelledby="t d"><title id="t">Oil recovered faster than LNG through Hormuz</title><desc id="d">Quarterly average flows as a percentage of Q4 2025. Oil 100, 69, 24, 42. LNG 100, 70, 8, 13.</desc><metadata>EIA Global Energy Security Data, 16 November 2026, Table 4. Oil million b/d 21.6 15 5.1 9.1. LNG Bcf/d 10.5 7.4 0.8 1.4.</metadata><rect width="100%" height="100%" fill="#FBF8F1"/><path d="M0 2H792 M0 415H792" stroke="#1A1F24" stroke-width="4"/>
+<text x="35" y="33" font-family="Arial,sans-serif" font-weight="700" font-size="23" fill="#1A1F24" text-anchor="start">Hormuz flows  /  Oil and LNG</text>
+<text x="35" y="57" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#1A1F24" text-anchor="start">Quarterly average as a share of Q4 2025 flows</text>
+<text x="66" y="355.0" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="end">0%</text>
+<path d="M72 351.0H687" stroke="#C6BFAE"/>
+<text x="66" y="292.0" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="end">25%</text>
+<path d="M72 288.0H687" stroke="#C6BFAE"/>
+<text x="66" y="229.0" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="end">50%</text>
+<path d="M72 225.0H687" stroke="#C6BFAE"/>
+<text x="66" y="166.0" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="end">75%</text>
+<path d="M72 162.0H687" stroke="#C6BFAE"/>
+<text x="66" y="103.0" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="end">100%</text>
+<path d="M72 99.0H687" stroke="#C6BFAE"/>
+<text x="72.0" y="374" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="middle">Q4 25</text>
+<circle cx="72.0" cy="99.0" r="5" fill="#1A1F24"/>
+<text x="277.0" y="374" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="middle">Q1 26</text>
+<circle cx="277.0" cy="176.0" r="5" fill="#1A1F24"/>
+<text x="482.0" y="374" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="middle">Q2 26</text>
+<circle cx="482.0" cy="291.5" r="5" fill="#1A1F24"/>
+<text x="687.0" y="374" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="middle">Q3 26</text>
+<circle cx="687.0" cy="244.83333333333334" r="5" fill="#1A1F24"/>
+<polyline points="72.0,99.0 277.0,176.0 482.0,291.5 687.0,244.83333333333334" fill="none" stroke="#1A1F24" stroke-width="3" stroke-dasharray="none"/>
+<text x="696" y="240.83333333333334" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#1A1F24" text-anchor="start">Oil</text>
+<text x="696" y="258.83333333333337" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#1A1F24" text-anchor="start">42%</text>
+<circle cx="72.0" cy="99.0" r="4" fill="#A67C3D"/>
+<circle cx="277.0" cy="173.4" r="4" fill="#A67C3D"/>
+<circle cx="482.0" cy="331.8" r="4" fill="#A67C3D"/>
+<circle cx="687.0" cy="317.4" r="4" fill="#A67C3D"/>
+<polyline points="72.0,99.0 277.0,173.4 482.0,331.8 687.0,317.4" fill="none" stroke="#A67C3D" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="696" y="313.4" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#1A1F24" text-anchor="start">LNG</text>
+<text x="696" y="331.4" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#1A1F24" text-anchor="start">13%</text>
+<text x="35" y="401" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#1A1F24" text-anchor="start">Source: US EIA, Table 4   /   Seven Gates Research</text></svg>

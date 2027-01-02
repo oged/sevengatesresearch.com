@@ -20,6 +20,16 @@ Required by sections 6.4, 6.5 and 16.4 of `docs/editorial-standard.md`. This fil
 ## Permanent register
 
 
+### 2027-01-02 · briefing/2027-01-02
+
+- **Type:** Daily Brief, five minutes, no rating.
+- **Entry route:** One unit of LNG for every seven before the war. Consider which party can redirect a Bonny cargo and receive the premium.
+- **Shape:** Renewed US and Israeli strikes on Iran, Nigeria's minerals and energy pledge, effective loss of AGOA eligibility for South Africa and Rwanda, and new US chip controls. Close on loaded LNG carriers reaching Asian buyers.
+- **Visual:** Oil and LNG traffic as a share of each series' own Q4 2025 average through Q3 2026. EIA Global Energy Security Data, Table 4, 16 November. Two responsive compositions of one figure.
+- **Cultural guests, quotations, anecdotes, jokes, social types:** None.
+- **Freshness check:** Compared the last twenty entries and permanent register. Renewed strikes warrant revisiting Hormuz. Cargo diversion rights and two different recovery rates replace earlier tanker incident counts. No retired jokes or phrases.
+- **Evidence limits:** Historical quarterly volumes do not establish current sailings. The investment pledge lacks a funding schedule. Reuters law update checked in search results, direct retrieval restricted, with the syndicated 1 January report for the provisions.
+
 ### 2027-01-01 · briefing/2027-01-01
 
 - **Type:** Daily Brief, no investment rating; master v6.6, five-minute read, about 779 editorial words.
